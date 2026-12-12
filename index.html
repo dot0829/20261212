@@ -1,83 +1,1844 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="zh-Hant" class="scroll-smooth">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="MUSE OBJECT — 給日常一點留白，給風格一點態度。">
-<title>MUSE OBJECT — Wear Your Mood</title>
-<style>
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@300;400;500;600;700&display=swap');
-:root{--ink:#24231f;--muted:#77756e;--paper:#f8f7f3;--white:#fff;--line:#e7e4dc;--accent:#a3a18b;--serif:Georgia,'Times New Roman',serif}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans','Noto Sans TC',sans-serif;font-size:14px}button,input{font:inherit}button{cursor:pointer}.announcement{background:#282822;color:#f7f5ed;text-align:center;padding:10px 16px;font-size:10px;letter-spacing:2px}.header{position:sticky;top:0;z-index:20;background:rgba(248,247,243,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.nav-wrap{max-width:1440px;margin:auto;padding:0 5.5%;height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}.logo{font-size:21px;letter-spacing:4px;font-weight:600;text-decoration:none;color:var(--ink);white-space:nowrap}.logo span{font-family:var(--serif);font-style:italic;font-weight:400}.nav{display:flex;align-items:center;gap:31px}.nav button,.utility button{border:0;background:none;color:var(--ink);padding:8px 0;font-size:11px;letter-spacing:1.3px}.nav button{position:relative}.nav button:after{content:"";position:absolute;bottom:1px;left:0;width:0;height:1px;background:var(--ink);transition:.25s}.nav button.active:after,.nav button:hover:after{width:100%}.utility{display:flex;gap:18px;align-items:center}.utility button{font-size:17px}.cart-count{font-size:10px;background:var(--ink);color:white;border-radius:50%;padding:3px 6px;vertical-align:top;margin-left:2px}.menu-toggle{display:none;border:0;background:none;font-size:22px}.page{display:none;animation:fade .35s ease}.page.active{display:block}@keyframes fade{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}.hero{max-width:1440px;margin:0 auto;padding:35px 5.5% 68px;display:grid;grid-template-columns:1.03fr .97fr;min-height:620px;gap:5%}.hero-copy{display:flex;flex-direction:column;justify-content:center;padding:5% 0}.eyebrow{font-size:10px;letter-spacing:3px;color:var(--muted);text-transform:uppercase}.hero h1{font-size:clamp(48px,6.5vw,88px);line-height:1.02;letter-spacing:-4px;font-weight:400;margin:25px 0 22px}.hero h1 em{font-family:var(--serif);font-weight:400}.hero-copy p{color:var(--muted);line-height:2;max-width:340px;font-size:12px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:20px;background:var(--ink);color:white;border:1px solid var(--ink);padding:16px 23px;font-size:10px;letter-spacing:2px;text-decoration:none;transition:.25s;width:max-content;margin-top:28px}.btn:hover{background:transparent;color:var(--ink)}.hero-art{position:relative;min-height:510px;background:#d9d4c8;overflow:hidden}.hero-art img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}.hero-note{position:absolute;bottom:22px;left:22px;background:rgba(248,247,243,.9);padding:14px 18px;font-size:10px;letter-spacing:1.5px}.section{max-width:1440px;margin:auto;padding:68px 5.5%}.section-head{display:flex;align-items:end;justify-content:space-between;margin-bottom:28px}.section-head h2{font-size:27px;font-weight:400;letter-spacing:-.8px;margin:9px 0 0}.text-link{color:var(--ink);font-size:10px;letter-spacing:1.5px;text-decoration:none;border-bottom:1px solid var(--ink);padding-bottom:5px}.product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px 17px}.product-card{min-width:0}.product-image{position:relative;overflow:hidden;background:#e9e6df;aspect-ratio:3/4}.product-image img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .55s}.product-card:hover .product-image img{transform:scale(1.035)}.tag{position:absolute;top:12px;left:12px;background:var(--paper);padding:7px 9px;font-size:9px;letter-spacing:1px}.quick-add{position:absolute;bottom:12px;left:12px;right:12px;border:0;background:rgba(248,247,243,.94);padding:13px;font-size:10px;letter-spacing:1.5px;opacity:0;transform:translateY(5px);transition:.25s}.product-card:hover .quick-add{opacity:1;transform:none}.product-info{display:flex;justify-content:space-between;gap:10px;padding-top:13px}.product-name{font-size:12px;letter-spacing:.3px}.product-price{font-size:12px;white-space:nowrap}.product-meta{font-size:10px;color:var(--muted);margin-top:7px}.editorial{background:#e9e7df;display:grid;grid-template-columns:1fr 1fr;min-height:390px}.editorial img{width:100%;height:100%;object-fit:cover;max-height:500px}.editorial-copy{display:flex;flex-direction:column;justify-content:center;padding:10% 13%}.editorial-copy h2{font-weight:400;font-size:clamp(32px,4vw,52px);line-height:1.15;margin:20px 0}.editorial-copy p{color:#69675f;line-height:2;font-size:12px}.category-tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.category-tile{height:360px;position:relative;overflow:hidden;background:#ddd}.category-tile img{width:100%;height:100%;object-fit:cover;transition:.5s}.category-tile:hover img{transform:scale(1.04)}.category-tile span{position:absolute;bottom:20px;left:20px;color:white;font-size:20px;letter-spacing:2px;text-shadow:0 1px 12px #333}.newsletter{background:#dcdacf;text-align:center;padding:70px 20px}.newsletter h2{font-size:30px;font-weight:400;margin:10px}.newsletter p{font-size:11px;color:var(--muted);line-height:1.9}.newsletter-form{display:flex;max-width:390px;margin:24px auto 0;border-bottom:1px solid #777}.newsletter-form input{flex:1;min-width:0;border:0;background:transparent;padding:13px 4px;outline:none;font-size:11px}.newsletter-form button{border:0;background:transparent;letter-spacing:1px;font-size:10px}.footer{background:#282822;color:#f4f2eb;padding:48px 5.5% 25px}.footer-inner{max-width:1320px;margin:auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:35px}.footer .logo{color:#f4f2eb}.footer p,.footer a{font-size:10px;color:#bcbab1;line-height:2.2;text-decoration:none}.footer h4{font-size:10px;letter-spacing:2px;font-weight:500}.copyright{max-width:1320px;margin:35px auto 0;border-top:1px solid #4b4a43;padding-top:18px;color:#96948b;font-size:9px;letter-spacing:1px}.page-banner{padding:78px 5.5% 60px;text-align:center;background:#e9e7df}.page-banner h1{font-size:48px;font-weight:400;letter-spacing:-2px;margin:15px 0}.page-banner p{color:var(--muted);font-size:11px;letter-spacing:1px}.shop-tools{display:flex;justify-content:space-between;align-items:center;margin-bottom:30px;gap:15px}.filters{display:flex;gap:8px;flex-wrap:wrap}.filter-btn{background:transparent;border:1px solid var(--line);padding:9px 14px;font-size:10px;letter-spacing:1px}.filter-btn.active,.filter-btn:hover{background:var(--ink);color:white;border-color:var(--ink)}.sort-select{background:transparent;border:0;border-bottom:1px solid var(--line);padding:9px;font-size:10px;color:var(--ink)}.about-layout{display:grid;grid-template-columns:1fr 1fr;gap:7%;align-items:center}.about-layout img{width:100%;max-height:620px;object-fit:cover}.about-layout h2{font-size:42px;font-weight:400;line-height:1.15}.about-layout p{color:var(--muted);font-size:12px;line-height:2.2}.cart-layout{display:grid;grid-template-columns:1.5fr .8fr;gap:50px}.cart-item{display:grid;grid-template-columns:100px 1fr auto;gap:18px;padding:18px 0;border-bottom:1px solid var(--line);align-items:center}.cart-item img{width:100px;height:125px;object-fit:cover}.cart-item h3{font-size:12px;font-weight:500}.cart-item p{font-size:10px;color:var(--muted)}.qty{display:flex;align-items:center;gap:12px;margin-top:12px}.qty button{background:none;border:1px solid var(--line);width:25px;height:25px}.remove{border:0;background:none;color:var(--muted);font-size:10px;text-decoration:underline}.summary{background:#eeece5;padding:25px;height:max-content}.summary h3{font-size:14px;font-weight:500;margin-top:0}.summary-row{display:flex;justify-content:space-between;font-size:11px;padding:12px 0;color:#65635c}.summary-total{border-top:1px solid #d8d5cc;margin-top:10px;padding-top:18px;font-weight:600;color:var(--ink)}.summary .btn{width:100%;margin-top:18px}.empty{text-align:center;padding:65px 15px;color:var(--muted);font-size:12px}.toast{position:fixed;bottom:25px;left:50%;transform:translate(-50%,20px);background:#282822;color:white;padding:13px 22px;font-size:11px;letter-spacing:1px;opacity:0;pointer-events:none;transition:.3s;z-index:50}.toast.show{opacity:1;transform:translate(-50%,0)}.mobile-nav{display:none}
-@media(max-width:900px){.nav{gap:15px}.nav button{font-size:10px}.hero{min-height:520px}.product-grid{grid-template-columns:repeat(2,1fr)}.footer-inner{grid-template-columns:1fr 1fr}.cart-layout{grid-template-columns:1fr}.summary{max-width:none}}
-@media(max-width:650px){.announcement{font-size:9px}.nav-wrap{height:65px;padding:0 5%}.menu-toggle{display:block}.nav{display:none;position:absolute;top:65px;left:0;right:0;background:var(--paper);padding:20px 6%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:18px}.nav.open{display:flex}.utility{gap:12px}.hero{grid-template-columns:1fr;padding:20px 5% 45px;gap:28px}.hero-copy{padding:35px 0 0}.hero h1{font-size:58px;margin:17px 0}.hero-art{min-height:420px}.section{padding:48px 5%}.section-head h2{font-size:23px}.product-grid{gap:25px 11px}.quick-add{opacity:1;transform:none;padding:10px}.category-tiles{grid-template-columns:1fr 1fr}.category-tile{height:245px}.category-tile:last-child{display:none}.editorial{grid-template-columns:1fr}.editorial img{height:330px}.editorial-copy{padding:45px 8%}.page-banner{padding:55px 5% 42px}.page-banner h1{font-size:38px}.shop-tools{align-items:flex-start;flex-direction:column}.about-layout{grid-template-columns:1fr}.about-layout h2{font-size:34px}.footer-inner{grid-template-columns:1fr 1fr;gap:25px}.footer-inner>div:first-child{grid-column:1/-1}.cart-item{grid-template-columns:78px 1fr auto;gap:12px}.cart-item img{width:78px;height:100px}}
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VØID / FORM — 極簡建築感女裝選品 | Official Store</title>
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Cormorant Garamond, Inter, Noto Sans TC -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind Configuration for Editorial Typography & Monochrome Palette -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Inter"', '"Noto Sans TC"', 'sans-serif'],
+          },
+          colors: {
+            obsidian: '#111111',
+            offwhite: '#FAFAFA',
+            stone: '#F2F2F0',
+            bordergray: '#E5E5E5',
+            muted: '#767676',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Sharp edges, high-contrast minimalist overrides */
+    * {
+      border-radius: 0px !important;
+    }
+
+    body {
+      background-color: #FAFAFA;
+      color: #111111;
+      font-family: 'Inter', 'Noto Sans TC', sans-serif;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    /* Subtle fade-in transition between SPA tabs */
+    .tab-view {
+      display: none;
+      animation: fadeIn 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .tab-view.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Custom minimal scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FAFAFA;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #111111;
+    }
+
+    /* Image hover zoom effect */
+    .editorial-img-wrap {
+      overflow: hidden;
+      background-color: #EFEFEF;
+    }
+    .editorial-img-wrap img {
+      transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .group:hover .editorial-img-wrap img {
+      transform: scale(1.04);
+    }
+
+    /* Active Navigation Underline */
+    .nav-link {
+      position: relative;
+    }
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 0%;
+      height: 1px;
+      background-color: #111111;
+      transition: width 0.3s ease;
+    }
+    .nav-link:hover::after,
+    .nav-link.active-nav::after {
+      width: 100%;
+    }
+  </style>
 </head>
-<body>
-<div class="announcement">COMPLIMENTARY SHIPPING ON ORDERS OVER NT$2,000　✳　NEW SEASON, NEW PERSPECTIVE</div>
-<header class="header"><div class="nav-wrap">
-<button class="menu-toggle" id="menuToggle" aria-label="開啟選單">☰</button>
-<a class="logo" href="#" onclick="showPage('home');return false">MUSE <span>OBJECT</span></a>
-<nav class="nav" id="mainNav">
-<button class="active" data-page="home">首頁 HOME</button><button data-page="shop">全部商品 SHOP</button><button data-page="tops">上衣 TOPS</button><button data-page="bottoms">下身 BOTTOMS</button><button data-page="accessories">配件 ACCESSORIES</button><button data-page="about">品牌故事 ABOUT</button>
-</nav>
-<div class="utility"><button aria-label="搜尋" onclick="showPage('shop');document.getElementById('searchInput').focus()">⌕</button><button aria-label="購物袋" onclick="showPage('cart')">♧<span class="cart-count" id="cartCount">0</span></button></div>
-</div></header>
-<main>
-<section class="page active" id="home">
-<div class="hero"><div class="hero-copy"><span class="eyebrow">2026 / THE EVERYDAY EDIT</span><h1>Less, but<br><em>better.</em></h1><p>不追逐短暫的流行，選擇真正喜歡的樣子。以俐落剪裁、舒服材質與剛剛好的細節，陪你過每一種日常。</p><button class="btn" onclick="showPage('shop')">EXPLORE COLLECTION　↗</button></div>
-<div class="hero-art"><img src="https://images.unsplash.com/photo-153910 나" onerror="this.src='https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1200&q=85'" alt="極簡日常穿搭形象照"><div class="hero-note">A QUIET KIND OF CONFIDENCE — 01/26</div></div></div>
-<div class="section"><div class="section-head"><div><span class="eyebrow">CURATED FOR YOU</span><h2>New arrivals / 新品上市</h2></div><a class="text-link" href="#" onclick="showPage('shop');return false">VIEW ALL　↗</a></div><div class="product-grid" id="homeProducts"></div></div>
-<div class="editorial"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=85" alt="日常穿搭靈感"><div class="editorial-copy"><span class="eyebrow">THE ART OF EVERYDAY</span><h2>Make space<br>for your own style.</h2><p>衣櫥不需要很多，留下真正喜歡、能夠自在搭配的單品就好。讓穿搭回到自己，而不是別人的目光。</p><button class="btn" onclick="showPage('about')">OUR PHILOSOPHY　↗</button></div></div>
-<div class="section"><div class="section-head"><div><span class="eyebrow">FIND YOUR MOOD</span><h2>Shop by category</h2></div></div><div class="category-tiles">
-<div class="category-tile" onclick="showPage('tops')"><img src="https://images.unsplash.com/photo-1551163943-3f6a855d1153?auto=format&fit=crop&w=700&q=85" alt="上衣系列"><span>TOPS　↗</span></div>
-<div class="category-tile" onclick="showPage('bottoms')"><img src="https://images.unsplash.com/photo-1506629905607-d9d7b6d5c5d7?auto=format&fit=crop&w=700&q=85" alt="下身系列"><span>BOTTOMS　↗</span></div>
-<div class="category-tile" onclick="showPage('accessories')"><img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=700&q=85" alt="配件系列"><span>OBJECTS　↗</span></div>
-</div></div>
-<div class="newsletter"><span class="eyebrow">STAY IN THE LOOP</span><h2>A little note from us.</h2><p>訂閱電子報，接收新品消息與會員限定優惠。</p><form class="newsletter-form" onsubmit="event.preventDefault();toast('感謝訂閱，期待與你分享日常。')"><input type="email" placeholder="YOUR EMAIL ADDRESS" required><button type="submit">SUBSCRIBE　↗</button></form></div>
-</section>
-<section class="page" id="shop"><div class="page-banner"><span class="eyebrow">THE COLLECTION</span><h1>Find your everyday.</h1><p>簡單穿搭，也能很有態度。</p></div><div class="section"><div class="shop-tools"><div class="filters"><button class="filter-btn active" data-filter="all">全部 ALL</button><button class="filter-btn" data-filter="tops">上衣 TOPS</button><button class="filter-btn" data-filter="bottoms">下身 BOTTOMS</button><button class="filter-btn" data-filter="accessories">配件 OBJECTS</button></div><div><input id="searchInput" placeholder="搜尋商品..." style="background:transparent;border:0;border-bottom:1px solid var(--line);padding:9px;width:130px;font-size:11px"><select class="sort-select" id="sortSelect"><option value="default">排序方式</option><option value="low">價格由低至高</option><option value="high">價格由高至低</option></select></div></div><div class="product-grid" id="shopProducts"></div></div></section>
-<section class="page" id="tops"><div class="page-banner"><span class="eyebrow">CATEGORY 01</span><h1>TOPS</h1><p>簡潔輪廓，穿出自己的節奏。</p></div><div class="section"><div class="product-grid" id="topsProducts"></div></div></section>
-<section class="page" id="bottoms"><div class="page-banner"><span class="eyebrow">CATEGORY 02</span><h1>BOTTOMS</h1><p>自在比例，日常剛剛好。</p></div><div class="section"><div class="product-grid" id="bottomsProducts"></div></div></section>
-<section class="page" id="accessories"><div class="page-banner"><span class="eyebrow">CATEGORY 03</span><h1>OBJECTS</h1><p>用細節，完成你的風格。</p></div><div class="section"><div class="product-grid" id="accessoriesProducts"></div></div></section>
-<section class="page" id="about"><div class="page-banner"><span class="eyebrow">A NOTE ABOUT US</span><h1>Not more. Just you.</h1><p>讓風格成為一種自在的選擇。</p></div><div class="section about-layout"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1100&q=85" alt="品牌風格形象"><div><span class="eyebrow">OUR PHILOSOPHY</span><h2>穿得簡單，<br>活得有自己的樣子。</h2><p>MUSE OBJECT 相信，風格不必大聲。好的衣服不需要繁複裝飾，而是能在日常裡陪伴你，讓你自在地做自己。</p><p>我們以「少而精」為出發點，挑選容易搭配、重視質感與剪裁的單品。從衣櫥裡的一件白襯衫，到出門前隨手拿起的配件，每個選擇都可以很簡單，也很有個性。</p><p>Wear what feels like you.</p><button class="btn" onclick="showPage('shop')">DISCOVER OUR PICKS　↗</button></div></div></section>
-<section class="page" id="cart"><div class="page-banner"><span class="eyebrow">YOUR SELECTION</span><h1>Shopping bag.</h1><p>喜歡的，就帶回日常。</p></div><div class="section cart-layout"><div id="cartItems"></div><aside class="summary"><h3>訂單摘要</h3><div class="summary-row"><span>商品小計</span><span id="subtotal">NT$ 0</span></div><div class="summary-row"><span>運費</span><span id="shipping">結帳時計算</span></div><div class="summary-row summary-total"><span>總計</span><span id="total">NT$ 0</span></div><p style="font-size:10px;color:var(--muted);line-height:1.8">單筆消費滿 NT$2,000 即享免運。</p><button class="btn" onclick="checkout()">前往結帳　↗</button></aside></div></section>
-</main>
-<footer class="footer"><div class="footer-inner"><div><a class="logo" href="#" onclick="showPage('home');return false">MUSE <span>OBJECT</span></a><p>Less, but better.<br>給日常一點留白，給風格一點態度。</p></div><div><h4>EXPLORE</h4><p><a href="#" onclick="showPage('shop');return false">全部商品</a><br><a href="#" onclick="showPage('tops');return false">上衣系列</a><br><a href="#" onclick="showPage('bottoms');return false">下身系列</a><br><a href="#" onclick="showPage('accessories');return false">配件選物</a></p></div><div><h4>INFORMATION</h4><p><a href="#" onclick="showPage('about');return false">品牌故事</a><br>配送與付款<br>退換貨政策<br>常見問題</p></div><div><h4>FOLLOW US</h4><p>Instagram<br>LINE Official<br>hello@museobject.com</p></div></div><div class="copyright">© 2026 MUSE OBJECT. ALL RIGHTS RESERVED.</div></footer>
-<div class="toast" id="toast"></div>
-<script>
-const products=[
-{id:1,name:'鬆弛感落肩襯衫',category:'tops',price:1280,color:'奶油白 / 灰藍',tag:'NEW',img:'https://images.unsplash.com/photo-1598554747436-c9293d6a588f?auto=format&fit=crop&w=800&q=85'},
-{id:2,name:'日常微寬版短T',category:'tops',price:680,color:'霧白 / 炭灰',tag:'BEST',img:'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=85'},
-{id:3,name:'柔感針織背心',category:'tops',price:880,color:'燕麥 / 黑',tag:'',img:'https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=800&q=85'},
-{id:4,name:'俐落西裝寬褲',category:'bottoms',price:1480,color:'深灰 / 奶茶',tag:'NEW',img:'https://images.unsplash.com/photo-1506629905607-d9d7b6d5c5d7?auto=format&fit=crop&w=800&q=85'},
-{id:5,name:'自然垂墜長裙',category:'bottoms',price:1380,color:'黑 / 卡其',tag:'',img:'https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?auto=format&fit=crop&w=800&q=85'},
-{id:6,name:'復古直筒丹寧褲',category:'bottoms',price:1580,color:'淺藍 / 深藍',tag:'',img:'https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=800&q=85'},
-{id:7,name:'極簡金屬耳環',category:'accessories',price:580,color:'霧金 / 銀',tag:'',img:'https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=800&q=85'},
-{id:8,name:'柔弧線條肩背包',category:'accessories',price:1680,color:'黑 / 奶油',tag:'NEW',img:'https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=85'},
-{id:9,name:'日常細版皮帶',category:'accessories',price:690,color:'咖啡 / 黑',tag:'',img:'https://images.unsplash.com/photo-1624222247344-550fb8c7c5f7?auto=format&fit=crop&w=800&q=85'},
-{id:10,name:'微正式短版外套',category:'tops',price:1880,color:'燕麥灰 / 黑',tag:'LIMITED',img:'https://images.unsplash.com/photo-1548624149-f2a3f2c2c7c7?auto=format&fit=crop&w=800&q=85'},
-{id:11,name:'慵懶感棉質長褲',category:'bottoms',price:1180,color:'淺灰 / 黑',tag:'',img:'https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=800&q=85'},
-{id:12,name:'日常帆布托特包',category:'accessories',price:490,color:'原色 / 黑',tag:'',img:'https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=800&q=85'}
-];
-let cart=JSON.parse(localStorage.getItem('museCart')||'[]'),currentFilter='all';
-const money=n=>'NT$ '+n.toLocaleString('en-US');
-function card(p){return `<article class="product-card"><div class="product-image"><img src="${p.img}" alt="${p.name}" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=80'">${p.tag?`<span class="tag">${p.tag}</span>`:''}<button class="quick-add" onclick="addToCart(${p.id})">ADD TO BAG　＋</button></div><div class="product-info"><span class="product-name">${p.name}</span><span class="product-price">${money(p.price)}</span></div><div class="product-meta">${p.color}</div></article>`}
-function renderGrid(id,list){document.getElementById(id).innerHTML=list.map(card).join('')||'<p class="empty">找不到符合條件的商品。</p>'}
-function renderAll(){renderGrid('homeProducts',products.slice(0,4));renderGrid('shopProducts',products);renderGrid('topsProducts',products.filter(p=>p.category==='tops'));renderGrid('bottomsProducts',products.filter(p=>p.category==='bottoms'));renderGrid('accessoriesProducts',products.filter(p=>p.category==='accessories'));updateCart()}
-function showPage(page){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===page));document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===page));document.getElementById('mainNav').classList.remove('open');window.scrollTo({top:0,behavior:'smooth'});if(page==='cart')updateCart()}
-document.querySelectorAll('.nav button').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
-document.getElementById('menuToggle').addEventListener('click',()=>document.getElementById('mainNav').classList.toggle('open'));
-document.querySelectorAll('.filter-btn').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.filter-btn').forEach(x=>x.classList.remove('active'));b.classList.add('active');currentFilter=b.dataset.filter;filterProducts()}));
-function filterProducts(){let q=document.getElementById('searchInput').value.trim().toLowerCase(),list=products.filter(p=>(currentFilter==='all'||p.category===currentFilter)&&(!q||p.name.toLowerCase().includes(q)||p.color.toLowerCase().includes(q)));let sort=document.getElementById('sortSelect').value;if(sort==='low')list.sort((a,b)=>a.price-b.price);if(sort==='high')list.sort((a,b)=>b.price-a.price);renderGrid('shopProducts',list)}
-document.getElementById('searchInput').addEventListener('input',filterProducts);document.getElementById('sortSelect').addEventListener('change',filterProducts);
-function addToCart(id){let item=cart.find(x=>x.id===id);if(item)item.qty++;else cart.push({id,qty:1});saveCart();toast('已加入購物袋')}
-function saveCart(){localStorage.setItem('museCart',JSON.stringify(cart));document.getElementById('cartCount').textContent=cart.reduce((s,x)=>s+x.qty,0);updateCart()}
-function changeQty(id,delta){let x=cart.find(x=>x.id===id);if(x)x.qty+=delta;cart=cart.filter(x=>x.qty>0);saveCart()}
-function removeItem(id){cart=cart.filter(x=>x.id!==id);saveCart()}
-function updateCart(){document.getElementById('cartCount').textContent=cart.reduce((s,x)=>s+x.qty,0);let el=document.getElementById('cartItems');if(!el)return;if(!cart.length){el.innerHTML='<div class="empty"><p style="font-size:30px">♧</p><p>你的購物袋目前是空的。</p><button class="btn" onclick="showPage(\\'shop\\')">去逛逛　↗</button></div>'}else{el.innerHTML=cart.map(x=>{let p=products.find(p=>p.id===x.id);return `<div class="cart-item"><img src="${p.img}" alt="${p.name}"><div><h3>${p.name}</h3><p>${p.color}</p><strong>${money(p.price)}</strong><div class="qty"><button onclick="changeQty(${p.id},-1)">−</button><span>${x.qty}</span><button onclick="changeQty(${p.id},1)">＋</button></div></div><button class="remove" onclick="removeItem(${p.id})">移除</button></div>`}).join('')};let sub=cart.reduce((s,x)=>s+products.find(p=>p.id===x.id).price*x.qty,0);document.getElementById('subtotal').textContent=money(sub);document.getElementById('shipping').textContent=sub===0?'—':sub>=2000?'FREE':money(100);document.getElementById('total').textContent=money(sub+(sub>0&&sub<2000?100:0))}
-function checkout(){if(!cart.length){toast('購物袋還沒有商品喔');return}toast('這是展示網站，尚未串接正式結帳功能。')}
-let toastTimer;function toast(msg){let el=document.getElementById('toast');el.textContent=msg;el.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),2400)}
-renderAll();
-</script>
-</body></html>
+<body class="min-h-screen flex flex-col justify-between selection:bg-obsidian selection:text-offwhite">
+
+  <!-- ==================== TOP ANNOUNCEMENT BAR ==================== -->
+  <div class="bg-obsidian text-offwhite text-[11px] tracking-[0.2em] uppercase py-2.5 px-4 text-center font-light">
+    2026 A/W COLLECTION — 全館滿 NT$3,000 免運費 · 首購輸入 <span class="underline font-medium">MINIMAL10</span> 享 9 折優惠
+  </div>
+
+  <!-- ==================== STICKY HEADER NAVIGATION ==================== -->
+  <header class="sticky top-0 z-40 bg-offwhite/95 backdrop-blur-md border-b border-bordergray">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 h-16 sm:h-20 flex items-center justify-between">
+      
+      <!-- Mobile Hamburger Menu Button -->
+      <button id="mobile-menu-btn" aria-label="開啟選單" class="lg:hidden p-2 -ml-2 text-obsidian focus:outline-none">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.25" viewBox="0 0 24 24">
+          <path stroke-linecap="square" d="M3 7h18M3 12h18M3 17h12" />
+        </svg>
+      </button>
+
+      <!-- Brand Logo -->
+      <a href="#home" data-tab="home" class="tab-trigger font-serif text-2xl sm:text-3xl tracking-[0.18em] font-medium text-obsidian uppercase">
+        VØID <span class="font-light text-muted">/</span> FORM
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="hidden lg:flex items-center space-x-10 text-xs tracking-[0.16em] uppercase">
+        <a href="#home" data-tab="home" class="tab-trigger nav-link active-nav py-1">首頁 <span class="text-[10px] text-muted ml-0.5">HOME</span></a>
+        <a href="#shop" data-tab="shop" class="tab-trigger nav-link py-1">全部商品 <span class="text-[10px] text-muted ml-0.5">SHOP</span></a>
+        <a href="#lookbook" data-tab="lookbook" class="tab-trigger nav-link py-1">穿搭靈感 <span class="text-[10px] text-muted ml-0.5">LOOKBOOK</span></a>
+        <a href="#about" data-tab="about" class="tab-trigger nav-link py-1">品牌理念 <span class="text-[10px] text-muted ml-0.5">ABOUT</span></a>
+        <a href="#faq" data-tab="faq" class="tab-trigger nav-link py-1">購物須知 <span class="text-[10px] text-muted ml-0.5">GUIDE</span></a>
+      </nav>
+
+      <!-- Header Right Actions -->
+      <div class="flex items-center space-x-4 sm:space-x-6">
+        <button data-tab="shop" class="tab-trigger hidden sm:inline-flex items-center text-xs tracking-[0.15em] text-muted hover:text-obsidian transition">
+          <svg class="w-4 h-4 mr-1.5" fill="none" stroke="currentColor" stroke-width="1.4" viewBox="0 0 24 24">
+            <circle cx="11" cy="11" r="7" />
+            <path d="M20 20l-3.5-3.5" />
+          </svg>
+          SEARCH
+        </button>
+
+        <button data-tab="cart" class="tab-trigger relative flex items-center text-xs tracking-[0.15em] uppercase hover:opacity-70 transition py-2">
+          <svg class="w-5 h-5 mr-1.5" fill="none" stroke="currentColor" stroke-width="1.3" viewBox="0 0 24 24">
+            <path d="M6 7h12l1 13H5L6 7z" />
+            <path d="M9 7V5a3 3 0 016 0v2" />
+          </svg>
+          <span class="hidden sm:inline">BAG</span>
+          <span id="header-cart-count" class="ml-1.5 bg-obsidian text-offwhite text-[10px] px-1.5 py-0.5 font-medium">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Navigation Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-offwhite border-b border-bordergray px-6 py-6 space-y-5">
+      <div class="flex flex-col space-y-4 text-sm tracking-[0.18em] uppercase">
+        <a href="#home" data-tab="home" class="tab-trigger mobile-nav-item py-1 border-b border-bordergray/60 flex justify-between">
+          <span>首頁</span><span class="font-serif italic text-muted">Home</span>
+        </a>
+        <a href="#shop" data-tab="shop" class="tab-trigger mobile-nav-item py-1 border-b border-bordergray/60 flex justify-between">
+          <span>全部商品</span><span class="font-serif italic text-muted">Collection</span>
+        </a>
+        <a href="#lookbook" data-tab="lookbook" class="tab-trigger mobile-nav-item py-1 border-b border-bordergray/60 flex justify-between">
+          <span>穿搭靈感</span><span class="font-serif italic text-muted">Lookbook</span>
+        </a>
+        <a href="#about" data-tab="about" class="tab-trigger mobile-nav-item py-1 border-b border-bordergray/60 flex justify-between">
+          <span>品牌理念</span><span class="font-serif italic text-muted">Philosophy</span>
+        </a>
+        <a href="#faq" data-tab="faq" class="tab-trigger mobile-nav-item py-1 border-b border-bordergray/60 flex justify-between">
+          <span>購物須知</span><span class="font-serif italic text-muted">Size & FAQ</span>
+        </a>
+        <a href="#cart" data-tab="cart" class="tab-trigger mobile-nav-item py-1 flex justify-between font-medium">
+          <span>購物車與結帳</span><span class="font-serif italic text-muted">Shopping Bag</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== MAIN CONTENT CONTAINER ==================== -->
+  <main class="flex-grow">
+
+    <!-- ================================================================
+         TAB 1: 首頁 (HOME / EDITORIAL PORTAL)
+         ================================================================ -->
+    <section id="view-home" class="tab-view active">
+      <!-- Hero Editorial Banner -->
+      <div class="relative w-full h-[78vh] sm:h-[85vh] bg-obsidian overflow-hidden">
+        <img 
+          src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=1920&q=85" 
+          onerror="this.src='https://placehold.co/1920x1080/111111/FAFAFA?text=VOID+FORM+2026'"
+          alt="VØID FORM 2026 A/W Editorial" 
+          class="w-full h-full object-cover object-center opacity-75 scale-105 transition-transform duration-1000"
+        />
+        <div class="absolute inset-0 bg-gradient-to-t from-obsidian/80 via-obsidian/20 to-transparent"></div>
+        
+        <div class="absolute inset-0 max-w-7xl mx-auto px-6 sm:px-10 flex flex-col justify-end pb-14 sm:pb-24 text-offwhite">
+          <p class="text-xs sm:text-sm tracking-[0.3em] uppercase mb-3 text-offwhite/80">
+            2026 AUTUMN / WINTER CAMPAIGN
+          </p>
+          <h1 class="font-serif text-4xl sm:text-6xl md:text-7xl font-normal tracking-wide leading-[1.08] max-w-3xl">
+            SILENCE IN <br class="sm:hidden" /><span class="italic font-light">STRUCTURE.</span>
+          </h1>
+          <p class="mt-4 sm:mt-6 text-sm sm:text-base text-offwhite/85 max-w-lg font-light leading-relaxed tracking-wide">
+            摒棄多餘裝飾，回歸線條與輪廓的純粹本質。為獨立、冷靜且具建築感美學的現代女性打造日常制服。
+          </p>
+          <div class="mt-8 flex flex-wrap gap-4">
+            <button data-tab="shop" class="tab-trigger bg-offwhite text-obsidian px-8 py-4 text-xs tracking-[0.22em] uppercase font-medium hover:bg-obsidian hover:text-offwhite border border-offwhite transition duration-300">
+              探索全系列 SHOP NOW
+            </button>
+            <button data-tab="lookbook" class="tab-trigger bg-transparent text-offwhite px-8 py-4 text-xs tracking-[0.22em] uppercase font-light border border-offwhite/60 hover:border-offwhite transition duration-300">
+              2026 穿搭特輯 LOOKBOOK
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Curated Collections Asymmetric Grid -->
+      <div class="max-w-7xl mx-auto px-4 sm:px-8 py-20 sm:py-28">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-12 border-b border-bordergray pb-6">
+          <div>
+            <span class="text-[11px] tracking-[0.25em] text-muted uppercase block mb-2">CURATED ARCHIVE</span>
+            <h2 class="font-serif text-3xl sm:text-4xl tracking-wide">核心企劃系列</h2>
+          </div>
+          <button data-tab="shop" class="tab-trigger mt-4 sm:mt-0 text-xs tracking-[0.2em] uppercase underline underline-offset-4 hover:opacity-60 transition self-start sm:self-auto">
+            瀏覽全部單品 →
+          </button>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-6 sm:gap-8">
+          <!-- Card 1: Outerwear -->
+          <div data-tab="shop" data-filter="Outerwear" class="tab-trigger group cursor-pointer md:col-span-6">
+            <div class="editorial-img-wrap aspect-[4/5] relative">
+              <img 
+                src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=1000&q=80" 
+                onerror="this.src='https://placehold.co/800x1000/E5E5E5/111111?text=OUTERWEAR'"
+                alt="Architectural Tailoring" 
+                class="w-full h-full object-cover"
+              />
+              <div class="absolute bottom-5 left-5 bg-offwhite/95 px-4 py-2 text-[11px] tracking-[0.2em] uppercase">
+                01 / OUTERWEAR
+              </div>
+            </div>
+            <div class="mt-4 flex justify-between items-baseline">
+              <h3 class="text-base font-medium tracking-wider">建築廓形大衣與西裝</h3>
+              <span class="font-serif italic text-sm text-muted">Structured Coats</span>
+            </div>
+          </div>
+
+          <!-- Card 2 & 3 Stacked -->
+          <div class="md:col-span-6 flex flex-col justify-between gap-8">
+            <div data-tab="shop" data-filter="Tops" class="tab-trigger group cursor-pointer">
+              <div class="editorial-img-wrap aspect-[16/10] relative">
+                <img 
+                  src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1000&q=80" 
+                  onerror="this.src='https://placehold.co/1000x625/E5E5E5/111111?text=TOPS+%26+KNITS'"
+                  alt="Deconstructed Tops" 
+                  class="w-full h-full object-cover"
+                />
+                <div class="absolute bottom-4 left-4 bg-offwhite/95 px-4 py-1.5 text-[11px] tracking-[0.2em] uppercase">
+                  02 / TOPS & KNITWEAR
+                </div>
+              </div>
+              <div class="mt-3 flex justify-between items-baseline">
+                <h3 class="text-base font-medium tracking-wider">解構襯衫與垂墜針織</h3>
+                <span class="font-serif italic text-sm text-muted">Deconstructed Tops</span>
+              </div>
+            </div>
+
+            <div data-tab="shop" data-filter="Bottoms" class="tab-trigger group cursor-pointer">
+              <div class="editorial-img-wrap aspect-[16/10] relative">
+                <img 
+                  src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=1000&q=80" 
+                  onerror="this.src='https://placehold.co/1000x625/E5E5E5/111111?text=TROUSERS'"
+                  alt="Wide Pleated Trousers" 
+                  class="w-full h-full object-cover"
+                />
+                <div class="absolute bottom-4 left-4 bg-offwhite/95 px-4 py-1.5 text-[11px] tracking-[0.2em] uppercase">
+                  03 / BOTTOMS
+                </div>
+              </div>
+              <div class="mt-3 flex justify-between items-baseline">
+                <h3 class="text-base font-medium tracking-wider">高腰打摺寬版長褲</h3>
+                <span class="font-serif italic text-sm text-muted">Fluid Trousers</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- New Arrivals Grid (4 Featured Products) -->
+      <div class="bg-stone py-20 sm:py-28 border-y border-bordergray">
+        <div class="max-w-7xl mx-auto px-4 sm:px-8">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-12">
+            <div>
+              <span class="text-[11px] tracking-[0.25em] text-muted uppercase block mb-2">JUST LANDED</span>
+              <h2 class="font-serif text-3xl sm:text-4xl tracking-wide">本週新作 NEW ARRIVALS</h2>
+            </div>
+            <button data-tab="shop" class="tab-trigger mt-4 sm:mt-0 text-xs tracking-[0.2em] uppercase border border-obsidian px-5 py-2.5 hover:bg-obsidian hover:text-offwhite transition self-start sm:self-auto">
+              查看全部商品 (12)
+            </button>
+          </div>
+
+          <div id="home-new-arrivals" class="grid grid-cols-2 lg:grid-cols-4 gap-x-4 gap-y-10 sm:gap-x-8">
+            <!-- Dynamically populated via JS -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Editorial Brand Manifesto Banner -->
+      <div class="max-w-4xl mx-auto px-6 py-24 sm:py-32 text-center">
+        <p class="text-[11px] tracking-[0.3em] text-muted uppercase mb-6">THE MANIFESTO</p>
+        <blockquote class="font-serif text-2xl sm:text-4xl leading-relaxed text-obsidian font-normal">
+          “真正的個性無需喧嘩。當剪裁精準到毫米，黑白灰便能演繹出最鋒利的語言。”
+        </blockquote>
+        <p class="mt-6 text-xs sm:text-sm text-muted tracking-widest uppercase">
+          — VØID / FORM STUDIO, TAIPEI
+        </p>
+        <div class="mt-10">
+          <button data-tab="about" class="tab-trigger text-xs tracking-[0.22em] uppercase border-b border-obsidian pb-1.5 hover:opacity-60 transition">
+            閱讀品牌故事 READ MORE
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         TAB 2: 全部商品 (ALL PRODUCTS / SHOP)
+         ================================================================ -->
+    <section id="view-shop" class="tab-view">
+      <div class="max-w-7xl mx-auto px-4 sm:px-8 py-12 sm:py-16">
+        
+        <!-- Page Header -->
+        <div class="border-b border-bordergray pb-8 mb-8">
+          <span class="text-[11px] tracking-[0.25em] text-muted uppercase block mb-2">COLLECTION 2026</span>
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <h1 class="font-serif text-3xl sm:text-5xl tracking-wide">全部商品 ALL PRODUCTS</h1>
+            <p class="text-xs sm:text-sm text-muted max-w-md leading-relaxed">
+              精選高支數純棉、日本三醋酸與重磅羊毛混紡面料，打造跨季耐穿的極簡單品。
+            </p>
+          </div>
+        </div>
+
+        <!-- Filter & Sort Controls Bar -->
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-8 mb-8 border-b border-bordergray">
+          <!-- Category Filter Buttons -->
+          <div id="category-filters" class="flex flex-wrap gap-2">
+            <button data-cat="All" class="cat-btn active-cat bg-obsidian text-offwhite border border-obsidian px-4 py-2 text-xs tracking-[0.15em] uppercase transition">
+              全部 ALL
+            </button>
+            <button data-cat="Tops" class="cat-btn bg-transparent text-obsidian border border-bordergray hover:border-obsidian px-4 py-2 text-xs tracking-[0.15em] uppercase transition">
+              上衣 TOPS
+            </button>
+            <button data-cat="Bottoms" class="cat-btn bg-transparent text-obsidian border border-bordergray hover:border-obsidian px-4 py-2 text-xs tracking-[0.15em] uppercase transition">
+              下身 BOTTOMS
+            </button>
+            <button data-cat="Outerwear" class="cat-btn bg-transparent text-obsidian border border-bordergray hover:border-obsidian px-4 py-2 text-xs tracking-[0.15em] uppercase transition">
+              外套 OUTERWEAR
+            </button>
+            <button data-cat="Accessories" class="cat-btn bg-transparent text-obsidian border border-bordergray hover:border-obsidian px-4 py-2 text-xs tracking-[0.15em] uppercase transition">
+              配件 ACCESSORIES
+            </button>
+          </div>
+
+          <!-- Search & Sort Controls -->
+          <div class="flex flex-wrap items-center gap-3">
+            <input 
+              type="text" 
+              id="shop-search-input" 
+              placeholder="搜尋單品關鍵字..." 
+              class="border border-bordergray bg-white px-3.5 py-2 text-xs focus:outline-none focus:border-obsidian w-full sm:w-48"
+            />
+            <select id="shop-sort-select" class="border border-bordergray bg-white px-3.5 py-2 text-xs tracking-wider focus:outline-none focus:border-obsidian cursor-pointer w-full sm:w-auto">
+              <option value="default">排序：精選推薦</option>
+              <option value="price-asc">價格：由低到高</option>
+              <option value="price-desc">價格：由高到低</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Product Count Indicator -->
+        <div class="mb-6 flex justify-between items-center text-xs text-muted tracking-wider">
+          <span id="product-count-label">顯示 12 件單品</span>
+          <span>點擊商品可檢視版型細節與尺寸</span>
+        </div>
+
+        <!-- Product Catalog Grid -->
+        <div id="shop-product-grid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-4 gap-y-12 sm:gap-x-8">
+          <!-- Dynamically populated via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         TAB 3: 穿搭靈感 (LOOKBOOK / EDITORIAL STYLING)
+         ================================================================ -->
+    <section id="view-lookbook" class="tab-view">
+      <div class="max-w-7xl mx-auto px-4 sm:px-8 py-12 sm:py-20">
+        <div class="max-w-2xl mb-16">
+          <span class="text-[11px] tracking-[0.25em] text-muted uppercase block mb-2">EDITORIAL STYLING</span>
+          <h1 class="font-serif text-3xl sm:text-5xl tracking-wide mb-4">穿搭靈感 LOOKBOOK</h1>
+          <p class="text-sm text-muted leading-relaxed">
+            透過層次疊穿、異材質碰撞與比例重塑，探索 VØID / FORM 2026 秋冬系列的多元穿法。點擊下方組合可直接將整套單品加入購物車。
+          </p>
+        </div>
+
+        <div id="lookbook-container" class="space-y-24 sm:space-y-32">
+          <!-- Dynamically populated via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         TAB 4: 品牌理念 (ABOUT / BRAND STORY)
+         ================================================================ -->
+    <section id="view-about" class="tab-view">
+      <div class="max-w-7xl mx-auto px-4 sm:px-8 py-12 sm:py-20">
+        <!-- Editorial Split Hero -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center mb-24">
+          <div class="lg:col-span-6">
+            <div class="editorial-img-wrap aspect-[4/5]">
+              <img 
+                src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1000&q=85" 
+                onerror="this.src='https://placehold.co/800x1000/111111/FAFAFA?text=VOID+FORM+STUDIO'"
+                alt="Minimalist Studio Aesthetic" 
+                class="w-full h-full object-cover"
+              />
+            </div>
+          </div>
+          <div class="lg:col-span-6 space-y-6">
+            <span class="text-[11px] tracking-[0.3em] text-muted uppercase">ABOUT VØID / FORM</span>
+            <h1 class="font-serif text-3xl sm:text-5xl leading-tight">
+              LESS NOISE,<br /><span class="italic font-light">MORE FORM.</span>
+            </h1>
+            <div class="w-12 h-[1px] bg-obsidian my-4"></div>
+            <p class="text-sm sm:text-base text-obsidian/85 leading-loose font-light">
+              創立於台北的極簡女裝選品與設計品牌 <strong>VØID / FORM</strong>，靈感源於粗獷主義建築（Brutalism）與當代極簡雕塑。我們相信服裝不該是短暫消耗的快時尚符號，而是陪伴女性應對日常節奏的「第二層結構」。
+            </p>
+            <p class="text-sm sm:text-base text-obsidian/85 leading-loose font-light">
+              每一季我們嚴格限制單品數量，將重心放在肩線弧度、垂墜重量的平衡以及觸感純粹的天然與再生纖維。不追逐浮誇印花，只專注於黑、白、灰、燕麥色之間的微妙光影層次。
+            </p>
+          </div>
+        </div>
+
+        <!-- 3 Pillars Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-3 border-t border-b border-bordergray divide-y md:divide-y-0 md:divide-x divide-bordergray">
+          <div class="py-10 md:px-8">
+            <span class="font-serif italic text-2xl text-muted block mb-3">01.</span>
+            <h3 class="text-sm tracking-[0.2em] uppercase font-medium mb-3">建築感立體剪裁</h3>
+            <p class="text-xs sm:text-sm text-muted leading-relaxed">
+              針對亞洲女性身形微調肩寬與袖籠比例，即使在寬鬆廓形下依然保持俐落挺拔的線條感。
+            </p>
+          </div>
+          <div class="py-10 md:px-8">
+            <span class="font-serif italic text-2xl text-muted block mb-3">02.</span>
+            <h3 class="text-sm tracking-[0.2em] uppercase font-medium mb-3">永續環境友善面料</h3>
+            <p class="text-xs sm:text-sm text-muted leading-relaxed">
+              優先採用日本三醋酸纖維、GOTS 認證有機長絨棉及可溯源美麗諾羊毛，兼具親膚透氣與抗皺垂墜度。
+            </p>
+          </div>
+          <div class="py-10 md:px-8">
+            <span class="font-serif italic text-2xl text-muted block mb-3">03.</span>
+            <h3 class="text-sm tracking-[0.2em] uppercase font-medium mb-3">跨季節膠囊衣櫥</h3>
+            <p class="text-xs sm:text-sm text-muted leading-relaxed">
+              全系列單品皆可相互混搭，降低衣櫥決策疲勞，讓每一件單品都能在未來五年持續穿著。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         TAB 5: 購物須知 (FAQ & SIZE GUIDE)
+         ================================================================ -->
+    <section id="view-faq" class="tab-view">
+      <div class="max-w-5xl mx-auto px-4 sm:px-8 py-12 sm:py-20">
+        <div class="mb-14 border-b border-bordergray pb-8">
+          <span class="text-[11px] tracking-[0.25em] text-muted uppercase block mb-2">CUSTOMER CARE</span>
+          <h1 class="font-serif text-3xl sm:text-5xl tracking-wide">購物須知與尺寸指南</h1>
+        </div>
+
+        <!-- Size Guide Table -->
+        <div class="mb-20">
+          <h2 class="text-sm tracking-[0.2em] uppercase font-medium mb-2">SIZE GUIDE / 通用尺寸對照表 (CM)</h2>
+          <p class="text-xs text-muted mb-6">※ 本品牌版型多採微寬鬆廓形設計，平量誤差 ±1.5 cm 屬正常範圍。Model 身高 174cm / 體重 50kg，著用 M 號。</p>
+          
+          <div class="overflow-x-auto border border-bordergray bg-white">
+            <table class="w-full text-left border-collapse text-xs sm:text-sm">
+              <thead>
+                <tr class="bg-obsidian text-offwhite uppercase tracking-wider text-xs">
+                  <th class="py-4 px-5 font-medium">尺碼 SIZE</th>
+                  <th class="py-4 px-5 font-medium">建議身型</th>
+                  <th class="py-4 px-5 font-medium">肩寬 (cm)</th>
+                  <th class="py-4 px-5 font-medium">胸圍 (cm)</th>
+                  <th class="py-4 px-5 font-medium">腰圍 (cm)</th>
+                  <th class="py-4 px-5 font-medium">建議身高</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-bordergray">
+                <tr>
+                  <td class="py-4 px-5 font-medium">S</td>
+                  <td class="py-4 px-5 text-muted">42 - 50 kg</td>
+                  <td class="py-4 px-5">41</td>
+                  <td class="py-4 px-5">96</td>
+                  <td class="py-4 px-5">64 - 68</td>
+                  <td class="py-4 px-5">155 - 164 cm</td>
+                </tr>
+                <tr class="bg-stone/50">
+                  <td class="py-4 px-5 font-medium">M</td>
+                  <td class="py-4 px-5 text-muted">50 - 58 kg</td>
+                  <td class="py-4 px-5">43</td>
+                  <td class="py-4 px-5">102</td>
+                  <td class="py-4 px-5">69 - 74</td>
+                  <td class="py-4 px-5">162 - 172 cm</td>
+                </tr>
+                <tr>
+                  <td class="py-4 px-5 font-medium">L</td>
+                  <td class="py-4 px-5 text-muted">58 - 66 kg</td>
+                  <td class="py-4 px-5">45</td>
+                  <td class="py-4 px-5">108</td>
+                  <td class="py-4 px-5">75 - 80</td>
+                  <td class="py-4 px-5">168 - 178 cm</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Accordion FAQ -->
+        <div>
+          <h2 class="text-sm tracking-[0.2em] uppercase font-medium mb-6">FREQUENTLY ASKED QUESTIONS / 常見問題</h2>
+          <div class="divide-y divide-bordergray border-t border-b border-bordergray" id="faq-accordion">
+            
+            <!-- FAQ Item 1 -->
+            <div class="faq-item">
+              <button class="faq-btn w-full py-5 text-left flex justify-between items-center text-sm font-medium tracking-wide hover:opacity-70 transition">
+                <span>01. 配送方式與運費計算說明</span>
+                <span class="faq-icon text-lg font-light">+</span>
+              </button>
+              <div class="faq-content hidden pb-6 text-xs sm:text-sm text-muted leading-relaxed space-y-2">
+                <p>• <strong>7-11 / 全家超商取貨</strong>：運費 NT$65（出貨後約 2-3 個工作天送達指定門市）。</p>
+                <p>• <strong>黑貓宅急便</strong>：運費 NT$100（出貨後約 1-2 個工作天送達）。</p>
+                <p>• <strong>免運優惠</strong>：單筆訂單結帳金額滿 <strong>NT$3,000</strong> 即享全台灣免運費。</p>
+              </div>
+            </div>
+
+            <!-- FAQ Item 2 -->
+            <div class="faq-item">
+              <button class="faq-btn w-full py-5 text-left flex justify-between items-center text-sm font-medium tracking-wide hover:opacity-70 transition">
+                <span>02. 退換貨政策與鑑賞期規範</span>
+                <span class="faq-icon text-lg font-light">+</span>
+              </button>
+              <div class="faq-content hidden pb-6 text-xs sm:text-sm text-muted leading-relaxed space-y-2">
+                <p>• 依照消費者保護法規定，線上購物享有商品到貨 <strong>7 天猶豫期</strong>（非試用期）。</p>
+                <p>• 退回商品必須保持全新狀態、吊牌未拆、無香水或洗衣精氣味、無化妝品沾染，並附完整原包裝。</p>
+                <p>• 如需辦理退換貨，請點擊右下角 <strong>LINE 官方客服按鈕</strong> 聯繫專員為您安排逆物流收件。</p>
+              </div>
+            </div>
+
+            <!-- FAQ Item 3 -->
+            <div class="faq-item">
+              <button class="faq-btn w-full py-5 text-left flex justify-between items-center text-sm font-medium tracking-wide hover:opacity-70 transition">
+                <span>03. 付款方式有哪些？</span>
+                <span class="faq-icon text-lg font-light">+</span>
+              </button>
+              <div class="faq-content hidden pb-6 text-xs sm:text-sm text-muted leading-relaxed space-y-2">
+                <p>• 支援信用卡一次付清（VISA / MasterCard / JCB）、LINE Pay 行動支付、ATM 虛擬帳號轉帳及超商取貨付款。</p>
+              </div>
+            </div>
+
+            <!-- FAQ Item 4 -->
+            <div class="faq-item">
+              <button class="faq-btn w-full py-5 text-left flex justify-between items-center text-sm font-medium tracking-wide hover:opacity-70 transition">
+                <span>04. 深色與特殊面料洗滌保養建議</span>
+                <span class="faq-icon text-lg font-light">+</span>
+              </button>
+              <div class="faq-content hidden pb-6 text-xs sm:text-sm text-muted leading-relaxed space-y-2">
+                <p>• 西裝外套、羊毛大衣與三醋酸單品建議送交專業乾洗，以維持版型挺度與布料光澤。</p>
+                <p>• 純棉與針織單品請翻面放入細網洗衣袋，使用中性冷洗精低速冷水洗滌，平放陰乾切勿高溫烘乾。</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         TAB 6: 完整購物車與結帳頁面 (FULL SHOPPING CART & CHECKOUT)
+         ================================================================ -->
+    <section id="view-cart" class="tab-view">
+      <div class="max-w-7xl mx-auto px-4 sm:px-8 py-12 sm:py-16">
+        
+        <!-- Header -->
+        <div class="border-b border-bordergray pb-6 mb-8 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+          <div>
+            <span class="text-[11px] tracking-[0.25em] text-muted uppercase block mb-2">YOUR SELECTION</span>
+            <h1 class="font-serif text-3xl sm:text-5xl tracking-wide">購物車與結帳 SHOPPING BAG</h1>
+          </div>
+          <button data-tab="shop" class="tab-trigger text-xs tracking-[0.18em] uppercase underline underline-offset-4 hover:opacity-60 transition self-start sm:self-auto">
+            ← 繼續選購其他單品
+          </button>
+        </div>
+
+        <!-- Free Shipping Progress Bar -->
+        <div class="bg-stone border border-bordergray p-4 sm:p-5 mb-10">
+          <div class="flex justify-between items-center text-xs tracking-wider mb-2.5">
+            <span id="shipping-progress-text" class="font-medium">距離免運門檻還差 NT$3,000</span>
+            <span id="shipping-progress-percent" class="text-muted">0%</span>
+          </div>
+          <div class="w-full h-1.5 bg-bordergray overflow-hidden">
+            <div id="shipping-progress-bar" class="h-full bg-obsidian transition-all duration-500" style="width: 0%"></div>
+          </div>
+        </div>
+
+        <!-- Main Cart Layout (Left: Items List / Right: Summary & Checkout Form) -->
+        <div id="cart-main-grid" class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12">
+          
+          <!-- Left Column: Cart Items -->
+          <div class="lg:col-span-7">
+            <div id="cart-items-container" class="divide-y divide-bordergray border-t border-b border-bordergray">
+              <!-- Cart items injected via JS -->
+            </div>
+
+            <!-- Empty Cart State (Hidden when items exist) -->
+            <div id="empty-cart-state" class="hidden py-20 text-center border border-bordergray bg-white">
+              <p class="font-serif text-2xl mb-3">您的購物袋目前是空的</p>
+              <p class="text-xs text-muted tracking-wider mb-8">探索 2026 秋冬系列，為衣櫥增添極簡建築輪廓單品。</p>
+              <button data-tab="shop" class="tab-trigger bg-obsidian text-offwhite px-8 py-3.5 text-xs tracking-[0.2em] uppercase hover:opacity-85 transition">
+                前往選購商品
+              </button>
+            </div>
+          </div>
+
+          <!-- Right Column: Order Summary & Checkout Form -->
+          <div id="cart-checkout-sidebar" class="lg:col-span-5">
+            <div class="bg-white border border-bordergray p-6 sm:p-8 sticky top-24">
+              <h2 class="text-sm tracking-[0.2em] uppercase font-medium pb-4 border-b border-bordergray mb-6">
+                訂單摘要 ORDER SUMMARY
+              </h2>
+
+              <!-- Promo Code Input -->
+              <div class="mb-6">
+                <label class="block text-[11px] tracking-[0.15em] text-muted uppercase mb-2">優惠代碼 PROMO CODE (試試輸入: MINIMAL10)</label>
+                <div class="flex">
+                  <input 
+                    type="text" 
+                    id="promo-code-input" 
+                    placeholder="輸入折扣碼" 
+                    class="flex-grow border border-bordergray px-3.5 py-2.5 text-xs uppercase focus:outline-none focus:border-obsidian"
+                  />
+                  <button id="apply-promo-btn" type="button" class="bg-obsidian text-offwhite px-5 py-2.5 text-xs tracking-[0.15em] uppercase hover:opacity-85 transition">
+                    套用
+                  </button>
+                </div>
+                <p id="promo-feedback" class="text-[11px] mt-1.5 hidden"></p>
+              </div>
+
+              <!-- Price Breakdown -->
+              <div class="space-y-3 text-xs sm:text-sm border-t border-b border-bordergray py-5 mb-6">
+                <div class="flex justify-between">
+                  <span class="text-muted">商品小計 Subtotal</span>
+                  <span id="summary-subtotal">NT$0</span>
+                </div>
+                <div id="discount-row" class="hidden flex justify-between text-obsidian font-medium">
+                  <span>優惠折扣 Discount (10%)</span>
+                  <span id="summary-discount">-NT$0</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-muted">運費 Shipping</span>
+                  <span id="summary-shipping">NT$80</span>
+                </div>
+                <div class="flex justify-between items-baseline pt-3 border-t border-bordergray text-base font-medium">
+                  <span>總計金額 TOTAL</span>
+                  <span id="summary-total" class="font-serif text-2xl">NT$0</span>
+                </div>
+              </div>
+
+              <!-- Direct Checkout Form -->
+              <form id="checkout-form" class="space-y-4">
+                <h3 class="text-xs tracking-[0.2em] uppercase font-medium pt-1">收件與結帳資訊 CHECKOUT</h3>
+                
+                <div>
+                  <label class="block text-[11px] text-muted mb-1">收件人姓名 *</label>
+                  <input type="text" id="chk-name" required placeholder="請輸入真實姓名" class="w-full border border-bordergray px-3.5 py-2.5 text-xs focus:outline-none focus:border-obsidian" />
+                </div>
+
+                <div>
+                  <label class="block text-[11px] text-muted mb-1">聯絡手機 *</label>
+                  <input type="tel" id="chk-phone" required placeholder="0912-345-678" class="w-full border border-bordergray px-3.5 py-2.5 text-xs focus:outline-none focus:border-obsidian" />
+                </div>
+
+                <div>
+                  <label class="block text-[11px] text-muted mb-1">配送方式 *</label>
+                  <select id="chk-delivery" class="w-full border border-bordergray px-3.5 py-2.5 text-xs bg-white focus:outline-none focus:border-obsidian">
+                    <option value="7-11 超商取貨">7-11 超商取貨（請於備註或下欄填寫門市）</option>
+                    <option value="全家超商取貨">全家超商取貨</option>
+                    <option value="黑貓宅急便宅配">黑貓宅急便宅配到府</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label class="block text-[11px] text-muted mb-1">收件地址 / 超商門市名稱 *</label>
+                  <input type="text" id="chk-address" required placeholder="例：台北市大安區敦化南路一段... 或 7-11 敦南門市" class="w-full border border-bordergray px-3.5 py-2.5 text-xs focus:outline-none focus:border-obsidian" />
+                </div>
+
+                <div>
+                  <label class="block text-[11px] text-muted mb-1">付款方式 *</label>
+                  <select id="chk-payment" class="w-full border border-bordergray px-3.5 py-2.5 text-xs bg-white focus:outline-none focus:border-obsidian">
+                    <option value="信用卡線上刷卡">信用卡線上一次付清 (VISA / Master / JCB)</option>
+                    <option value="LINE Pay">LINE Pay 行動支付</option>
+                    <option value="超商取貨付款">超商取貨付款</option>
+                  </select>
+                </div>
+
+                <button type="submit" class="w-full mt-4 bg-obsidian text-offwhite py-4 text-xs tracking-[0.25em] uppercase font-medium hover:bg-obsidian/85 transition">
+                  確認送出訂單 PLACE ORDER
+                </button>
+              </form>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-obsidian text-offwhite border-t border-obsidian mt-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 py-16 sm:py-20">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-14 border-b border-white/15">
+        
+        <!-- Col 1: Brand -->
+        <div class="md:col-span-5 space-y-4">
+          <div class="font-serif text-2xl tracking-[0.2em]">VØID / FORM</div>
+          <p class="text-xs text-white/60 leading-relaxed max-w-sm">
+            極簡建築感女裝選品平台。以冷靜克制的剪裁語言，為現代女性打造無懼時間考驗的日常質感衣櫥。
+          </p>
+          <p class="text-[11px] text-white/40 tracking-widest uppercase pt-2">
+            TAIPEI SHOWROOM · BY APPOINTMENT ONLY
+          </p>
+        </div>
+
+        <!-- Col 2: Navigation -->
+        <div class="md:col-span-3 space-y-3 text-xs tracking-[0.15em]">
+          <div class="text-white/40 uppercase mb-4">NAVIGATION</div>
+          <ul class="space-y-2.5">
+            <li><button data-tab="home" class="tab-trigger hover:text-white/60 transition">首頁 HOME</button></li>
+            <li><button data-tab="shop" class="tab-trigger hover:text-white/60 transition">全部商品 SHOP</button></li>
+            <li><button data-tab="lookbook" class="tab-trigger hover:text-white/60 transition">穿搭靈感 LOOKBOOK</button></li>
+            <li><button data-tab="about" class="tab-trigger hover:text-white/60 transition">品牌理念 ABOUT</button></li>
+            <li><button data-tab="faq" class="tab-trigger hover:text-white/60 transition">購物須知 GUIDE</button></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Newsletter -->
+        <div class="md:col-span-4 space-y-4">
+          <div class="text-xs tracking-[0.15em] text-white/40 uppercase">NEWSLETTER</div>
+          <p class="text-xs text-white/70 leading-relaxed">
+            訂閱電子報，第一時間獲取新品預覽與會員專屬折扣碼。
+          </p>
+          <form id="newsletter-form" class="flex border border-white/30">
+            <input 
+              type="email" 
+              required 
+              placeholder="ENTER YOUR EMAIL" 
+              class="bg-transparent px-3.5 py-2.5 text-xs text-offwhite placeholder-white/40 focus:outline-none flex-grow"
+            />
+            <button type="submit" class="bg-offwhite text-obsidian px-5 py-2.5 text-xs tracking-[0.15em] uppercase font-medium hover:bg-white/90 transition">
+              訂閱
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row justify-between items-center text-[11px] text-white/40 tracking-widest gap-4">
+        <span>© 2026 VØID / FORM. ALL RIGHTS RESERVED.</span>
+        <span>DEPLOYED ON GITHUB PAGES · MINIMALIST APPAREL ARCHIVE</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================================================================
+       FIXED BOTTOM-RIGHT FLOATING ACTION BUTTONS (CART & LINE)
+       ================================================================ -->
+  <div class="fixed right-5 bottom-5 sm:right-7 sm:bottom-7 z-50 flex flex-col gap-3">
+    
+    <!-- Floating Cart Button -->
+    <button 
+      data-tab="cart" 
+      aria-label="前往購物車"
+      title="查看購物車"
+      class="tab-trigger group relative w-13 h-13 sm:w-14 sm:h-14 bg-obsidian text-offwhite border border-offwhite/20 shadow-2xl flex items-center justify-center hover:bg-white hover:text-obsidian hover:border-obsidian transition-all duration-300"
+    >
+      <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" stroke-width="1.4" viewBox="0 0 24 24">
+        <path d="M6 7h12l1 13H5L6 7z" />
+        <path d="M9 7V5a3 3 0 016 0v2" />
+      </svg>
+      <!-- Live Item Count Badge -->
+      <span id="floating-cart-badge" class="absolute -top-2 -left-2 bg-offwhite text-obsidian border border-obsidian text-[10px] font-semibold w-5 h-5 flex items-center justify-center">
+        0
+      </span>
+    </button>
+
+    <!-- Floating Official LINE Contact Button -->
+    <button 
+      id="floating-line-btn" 
+      aria-label="聯繫官方 LINE 客服"
+      title="聯繫官方 LINE 客服"
+      class="group relative w-13 h-13 sm:w-14 sm:h-14 bg-white text-obsidian border border-obsidian shadow-2xl flex items-center justify-center hover:bg-[#06C755] hover:text-white hover:border-[#06C755] transition-all duration-300"
+    >
+      <!-- Clean LINE SVG Icon -->
+      <svg class="w-6 h-6 sm:w-7 sm:h-7 fill-current" viewBox="0 0 24 24">
+        <path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/>
+      </svg>
+    </button>
+  </div>
+
+  <!-- ================================================================
+       MODAL 1: PRODUCT QUICK-VIEW & SIZE/COLOR SELECTION
+       ================================================================ -->
+  <div id="product-modal" class="fixed inset-0 z-50 hidden bg-obsidian/70 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-offwhite border border-obsidian max-w-3xl w-full max-h-[90vh] overflow-y-auto relative shadow-2xl">
+      <button id="close-product-modal" aria-label="關閉視窗" class="absolute top-4 right-4 z-10 w-9 h-9 bg-white border border-bordergray flex items-center justify-center text-obsidian hover:bg-obsidian hover:text-offwhite transition">
+        ✕
+      </button>
+
+      <div class="grid grid-cols-1 md:grid-cols-2">
+        <!-- Product Image -->
+        <div class="bg-stone aspect-[3/4] md:aspect-auto">
+          <img id="modal-prod-img" src="" alt="" class="w-full h-full object-cover" />
+        </div>
+
+        <!-- Product Details & Selector -->
+        <div class="p-6 sm:p-8 flex flex-col justify-between">
+          <div>
+            <span id="modal-prod-cat" class="text-[10px] tracking-[0.25em] text-muted uppercase block mb-1">CATEGORY</span>
+            <h2 id="modal-prod-title" class="text-xl sm:text-2xl font-medium tracking-wide mb-1">單品名稱</h2>
+            <p id="modal-prod-en" class="font-serif italic text-sm text-muted mb-4">English Subname</p>
+            <p id="modal-prod-price" class="font-serif text-2xl font-medium mb-5">NT$0</p>
+            
+            <p id="modal-prod-desc" class="text-xs text-obsidian/80 leading-relaxed mb-6 pb-6 border-b border-bordergray">
+              商品描述文字...
+            </p>
+
+            <!-- Color Selector -->
+            <div class="mb-5">
+              <label class="block text-[11px] tracking-[0.15em] uppercase text-muted mb-2">顏色 COLOR：<span id="modal-selected-color" class="text-obsidian font-medium">曜石黑</span></label>
+              <div id="modal-color-options" class="flex gap-2"></div>
+            </div>
+
+            <!-- Size Selector -->
+            <div class="mb-6">
+              <div class="flex justify-between items-center mb-2">
+                <label class="text-[11px] tracking-[0.15em] uppercase text-muted">尺寸 SIZE</label>
+                <button type="button" id="modal-size-guide-link" class="text-[11px] underline text-muted hover:text-obsidian">尺寸對照表</button>
+              </div>
+              <div id="modal-size-options" class="grid grid-cols-3 gap-2">
+                <button type="button" data-size="S" class="size-opt-btn border border-bordergray py-2 text-xs hover:border-obsidian transition">S</button>
+                <button type="button" data-size="M" class="size-opt-btn border border-obsidian bg-obsidian text-offwhite py-2 text-xs transition">M</button>
+                <button type="button" data-size="L" class="size-opt-btn border border-bordergray py-2 text-xs hover:border-obsidian transition">L</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="space-y-2.5 pt-2">
+            <button id="modal-add-to-cart-btn" class="w-full bg-obsidian text-offwhite py-3.5 text-xs tracking-[0.22em] uppercase font-medium hover:opacity-85 transition">
+              加入購物車 ADD TO BAG
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================================================================
+       MODAL 2: OFFICIAL LINE CONTACT MODAL
+       ================================================================ -->
+  <div id="line-modal" class="fixed inset-0 z-50 hidden bg-obsidian/70 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-offwhite border border-obsidian max-w-sm w-full p-7 relative text-center shadow-2xl">
+      <button id="close-line-modal" aria-label="關閉視窗" class="absolute top-3.5 right-3.5 w-8 h-8 flex items-center justify-center text-muted hover:text-obsidian">
+        ✕
+      </button>
+
+      <div class="w-12 h-12 mx-auto mb-4 bg-[#06C755] text-white flex items-center justify-center">
+        <svg class="w-7 h-7 fill-current" viewBox="0 0 24 24">
+          <path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/>
+        </svg>
+      </div>
+
+      <span class="text-[10px] tracking-[0.25em] text-muted uppercase block mb-1">CONCIERGE SERVICE</span>
+      <h3 class="font-serif text-2xl mb-2">VØID / FORM 官方 LINE</h3>
+      <p class="text-xs text-muted leading-relaxed mb-5">
+        尺寸版型諮詢、一對一穿搭建議或售後服務，歡迎加入官方帳號與造型顧問聯繫。
+      </p>
+
+      <!-- Minimalist SVG QR Code Representation -->
+      <div class="w-40 h-40 mx-auto bg-white border border-bordergray p-3 mb-4 flex items-center justify-center">
+        <svg viewBox="0 0 100 100" class="w-full h-full fill-obsidian">
+          <rect x="10" y="10" width="25" height="25" fill="none" stroke="#111" stroke-width="5"/>
+          <rect x="17" y="17" width="11" height="11"/>
+          <rect x="65" y="10" width="25" height="25" fill="none" stroke="#111" stroke-width="5"/>
+          <rect x="72" y="17" width="11" height="11"/>
+          <rect x="10" y="65" width="25" height="25" fill="none" stroke="#111" stroke-width="5"/>
+          <rect x="17" y="72" width="11" height="11"/>
+          <rect x="44" y="12" width="6" height="6"/><rect x="52" y="20" width="6" height="12"/>
+          <rect x="12" y="44" width="12" height="6"/><rect x="30" y="44" width="14" height="6"/>
+          <rect x="50" y="44" width="6" height="14"/><rect x="64" y="44" width="10" height="6"/>
+          <rect x="80" y="48" width="8" height="12"/><rect x="44" y="66" width="12" height="6"/>
+          <rect x="64" y="64" width="8" height="14"/><rect x="78" y="74" width="10" height="14"/>
+          <rect x="46" y="80" width="10" height="8"/>
+        </svg>
+      </div>
+
+      <!-- Copyable LINE ID Box -->
+      <div class="flex items-center justify-between border border-bordergray bg-white px-3.5 py-2.5 mb-4">
+        <span class="text-xs font-mono tracking-wider" id="line-official-id">@voidform_official</span>
+        <button id="copy-line-id-btn" class="text-[11px] uppercase tracking-wider bg-obsidian text-offwhite px-3 py-1 hover:opacity-80 transition">
+          複製 ID
+        </button>
+      </div>
+
+      <a 
+        href="https://line.me/R/ti/p/@voidform_official" 
+        target="_blank" 
+        rel="noopener noreferrer"
+        class="block w-full bg-[#06C755] text-white py-3 text-xs tracking-[0.18em] uppercase font-medium hover:opacity-90 transition"
+      >
+        直接開啟 LINE 對話 →
+      </a>
+      <p class="text-[10px] text-muted mt-3">服務時間：週一至週五 11:00 - 19:00</p>
+    </div>
+  </div>
+
+  <!-- ================================================================
+       MODAL 3: ORDER CONFIRMATION RECEIPT MODAL
+       ================================================================ -->
+  <div id="order-success-modal" class="fixed inset-0 z-50 hidden bg-obsidian/75 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-offwhite border border-obsidian max-w-md w-full p-8 text-center shadow-2xl">
+      <div class="w-12 h-12 mx-auto mb-4 bg-obsidian text-offwhite flex items-center justify-center text-lg">
+        ✓
+      </div>
+      <span class="text-[10px] tracking-[0.25em] text-muted uppercase block mb-1">ORDER CONFIRMED</span>
+      <h3 class="font-serif text-3xl mb-3">感謝您的訂購</h3>
+      <p class="text-xs text-muted leading-relaxed mb-6">
+        我們已收到您的訂單，倉儲團隊將於 1-2 個工作天內為您安排出貨。
+      </p>
+      
+      <div id="order-receipt-details" class="bg-white border border-bordergray p-4 text-left text-xs space-y-2 mb-6">
+        <!-- Populated dynamically -->
+      </div>
+
+      <button id="close-order-modal-btn" class="w-full bg-obsidian text-offwhite py-3.5 text-xs tracking-[0.2em] uppercase hover:opacity-85 transition">
+        返回首頁 CONTINUE SHOPPING
+      </button>
+    </div>
+  </div>
+
+  <!-- ================================================================
+       TOAST NOTIFICATION BANNER
+       ================================================================ -->
+  <div id="toast-notification" class="fixed top-24 right-5 z-50 bg-obsidian text-offwhite px-5 py-3.5 text-xs tracking-[0.12em] shadow-xl border border-white/15 transform translate-x-[150%] transition-transform duration-300 flex items-center gap-3">
+    <span id="toast-message">已加入購物車</span>
+  </div>
+
+  <!-- ================================================================
+       APPLICATION JAVASCRIPT (CATALOG, STATE, SPA ROUTING & CART)
+       ================================================================ -->
+  <script>
+    // 1. PRODUCT CATALOG DATA (12 Curated Minimalist Edgy Items)
+    const PRODUCTS = [
+      {
+        id: 'vf-01',
+        name: '建築感墊肩廓形西裝外套',
+        enName: 'Architectural Shoulder Blazer',
+        category: 'Outerwear',
+        price: 4280,
+        colors: ['曜石黑', '冷炭灰'],
+        image: 'https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=800&q=80',
+        desc: '採用日本進口高密度三醋酸混紡面料，微墊肩立體剪裁勾勒冷靜俐落肩線，單排暗釦設計展現極簡雕塑感。',
+        isNew: true
+      },
+      {
+        id: 'vf-02',
+        name: '解構不對稱領口純棉白襯衫',
+        enName: 'Deconstructed Asymmetric Shirt',
+        category: 'Tops',
+        price: 2480,
+        colors: ['純粹白', '霧岩灰'],
+        image: 'https://images.unsplash.com/photo-1598554747436-c9293d6a588f?auto=format&fit=crop&w=800&q=80',
+        desc: '100% 新疆長絨高支純棉，斜向門襟與可調節腰側綁帶設計，可單穿亦適合作為層次內搭。',
+        isNew: true
+      },
+      {
+        id: 'vf-03',
+        name: '高腰雙打摺垂墜西裝寬褲',
+        enName: 'Double-Pleated Wide Trousers',
+        category: 'Bottoms',
+        price: 2880,
+        colors: ['曜石黑', '燕麥米'],
+        image: 'https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=800&q=80',
+        desc: '正面雙向深打摺設計延伸腿部視覺比例，布料具極佳垂墜流動感，行走間自帶從容氣場。',
+        isNew: true
+      },
+      {
+        id: 'vf-04',
+        name: '露肩不規則羅紋針織上衣',
+        enName: 'Asymmetric Cut-Out Rib Knit',
+        category: 'Tops',
+        price: 2180,
+        colors: ['曜石黑', '象牙白'],
+        image: 'https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80',
+        desc: '精紡美麗諾羊毛與天絲混紡，鎖骨處幾何鏤空剪裁，在極簡中透露恰到好處的冷冽性感。',
+        isNew: true
+      },
+      {
+        id: 'vf-05',
+        name: '極簡霧面純素皮革方盒肩背包',
+        enName: 'Matte Box Shoulder Bag',
+        category: 'Accessories',
+        price: 3280,
+        colors: ['曜石黑'],
+        image: 'https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=80',
+        desc: '無任何外露金屬 Logo，純粹幾何方體輪廓搭配隱藏磁吸扣與可調式寬背帶。',
+        isNew: false
+      },
+      {
+        id: 'vf-06',
+        name: '重磅羊毛雙面呢長版大衣',
+        enName: 'Double-Faced Wool Trench Coat',
+        category: 'Outerwear',
+        price: 6880,
+        colors: ['深炭黑', '冷沙灰'],
+        image: 'https://images.unsplash.com/photo-1539533018447-63fcce2678e3?auto=format&fit=crop&w=800&q=80',
+        desc: '85% 澳洲美麗諾羊毛手工雙面縫製，無內裡結構輕盈保暖，落肩大翻領散發高冷編輯氣息。',
+        isNew: false
+      },
+      {
+        id: 'vf-07',
+        name: '開衩側邊垂墜感長版半身裙',
+        enName: 'Side-Slit Column Maxi Skirt',
+        category: 'Bottoms',
+        price: 2580,
+        colors: ['曜石黑', '深鐵灰'],
+        image: 'https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?auto=format&fit=crop&w=800&q=80',
+        desc: '直筒柱狀（Column）極簡廓形，左側高開衩設計兼顧步行便利與修長線條。',
+        isNew: false
+      },
+      {
+        id: 'vf-08',
+        name: '立領無袖重磅有機棉背心',
+        enName: 'Mock-Neck Heavy Cotton Tank',
+        category: 'Tops',
+        price: 1480,
+        colors: ['純粹白', '曜石黑', '水泥灰'],
+        image: 'https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=800&q=80',
+        desc: '320G 重磅精梳有機棉，內縮削肩剪裁修飾手臂線條，單穿不透膚。',
+        isNew: false
+      },
+      {
+        id: 'vf-09',
+        name: '短版立體剪裁防風機能夾克',
+        enName: 'Cropped Technical Shell Jacket',
+        category: 'Outerwear',
+        price: 3880,
+        colors: ['曜石黑', '冷霧銀'],
+        image: 'https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=800&q=80',
+        desc: '霧面微皺尼龍防潑水面料，下擺隱藏抽繩可自由變換繭型輪廓。',
+        isNew: false
+      },
+      {
+        id: 'vf-10',
+        name: '925 純銀不規則熔岩感耳骨夾',
+        enName: '925 Sterling Silver Organic Cuff',
+        category: 'Accessories',
+        price: 1680,
+        colors: ['冷冽銀'],
+        image: 'https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=800&q=80',
+        desc: '全手工蠟雕鑄造 925 純銀，無耳洞亦可配戴，為極簡造型注入冷調金屬光澤。',
+        isNew: false
+      },
+      {
+        id: 'vf-11',
+        name: '直筒微喇九分丹寧長褲',
+        enName: 'Raw-Edge Straight Denim',
+        category: 'Bottoms',
+        price: 2680,
+        colors: ['水洗炭黑', '原色深藍'],
+        image: 'https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=800&q=80',
+        desc: '13oz 日本赤耳丹寧布料，褲腳俐落不收邊處理，搭配短靴或樂福鞋皆具態度。',
+        isNew: false
+      },
+      {
+        id: 'vf-12',
+        name: '極簡幾何扣環真皮腰帶',
+        enName: 'Minimalist Buckle Leather Belt',
+        category: 'Accessories',
+        price: 1580,
+        colors: ['曜石黑'],
+        image: 'https://images.unsplash.com/photo-1624222247344-550fb60583dc?auto=format&fit=crop&w=800&q=80',
+        desc: '頭層植鞣牛皮搭配霧銀拉絲矩形扣環，可繫於西裝外套外打造高腰比例。',
+        isNew: false
+      }
+    ];
+
+    // 2. LOOKBOOK EDITORIAL SETS
+    const LOOKBOOKS = [
+      {
+        number: 'LOOK 01',
+        title: 'MONOLITH TAILORING / 單色建築廓形',
+        subtitle: '以墊肩西裝外套搭配雙打摺寬褲，透過全黑異材質疊穿建立冷靜專業的都市氣場。',
+        image: 'https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1100&q=85',
+        itemIds: ['vf-01', 'vf-08', 'vf-03']
+      },
+      {
+        number: 'LOOK 02',
+        title: 'ASYMMETRIC FLUIDITY / 解構流動線條',
+        subtitle: '不對稱白襯衫的硬挺棉質與柱狀長裙的垂墜律動形成張力對比，展現剛柔並濟的個性美學。',
+        image: 'https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=1100&q=85',
+        itemIds: ['vf-02', 'vf-07', 'vf-05']
+      },
+      {
+        number: 'LOOK 03',
+        title: 'WINTER SILENCE / 靜謐冬日層次',
+        subtitle: '雙面呢羊毛大衣內搭幾何鏤空羅紋針織，在冷冽季節中保有細膩的肌理層次。',
+        image: 'https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1100&q=85',
+        itemIds: ['vf-06', 'vf-04', 'vf-11']
+      }
+    ];
+
+    // 3. STATE MANAGEMENT (Cart persisted in localStorage)
+    const CART_STORAGE_KEY = 'void_form_cart_v1';
+    let cart = [];
+    let activeCategory = 'All';
+    let activeSort = 'default';
+    let searchQuery = '';
+    let promoDiscountRate = 0;
+    let currentModalProduct = null;
+    let modalSelectedColor = '';
+    let modalSelectedSize = 'M';
+
+    // Initialize Cart (Load from localStorage or pre-populate 1 sample item for instant preview)
+    function initCart() {
+      try {
+        const saved = localStorage.getItem(CART_STORAGE_KEY);
+        if (saved !== null) {
+          cart = JSON.parse(saved);
+        } else {
+          // Pre-populate 1 signature piece on first visit so user can immediately see full cart features
+          const defaultProd = PRODUCTS[0];
+          cart = [{
+            key: `${defaultProd.id}-${defaultProd.colors[0]}-M`,
+            id: defaultProd.id,
+            name: defaultProd.name,
+            enName: defaultProd.enName,
+            price: defaultProd.price,
+            color: defaultProd.colors[0],
+            size: 'M',
+            image: defaultProd.image,
+            qty: 1
+          }];
+          saveCart();
+        }
+      } catch (e) {
+        cart = [];
+      }
+      updateCartUI();
+    }
+
+    function saveCart() {
+      try {
+        localStorage.setItem(CART_STORAGE_KEY, JSON.stringify(cart));
+      } catch (e) {
+        console.warn('LocalStorage unavailable');
+      }
+    }
+
+    // Format Currency NT$
+    function formatPrice(num) {
+      return 'NT$' + num.toLocaleString('zh-TW');
+    }
+
+    // Show Minimalist Toast Notification
+    let toastTimeout;
+    function showToast(msg) {
+      const toast = document.getElementById('toast-notification');
+      const toastMsg = document.getElementById('toast-message');
+      toastMsg.textContent = msg;
+      toast.classList.remove('translate-x-[150%]');
+      toast.classList.add('translate-x-0');
+      
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.remove('translate-x-0');
+        toast.classList.add('translate-x-[150%]');
+      }, 2800);
+    }
+
+    // Add Item to Cart
+    function addToCart(productId, color = null, size = 'M', qty = 1) {
+      const prod = PRODUCTS.find(p => p.id === productId);
+      if (!prod) return;
+
+      const chosenColor = color || prod.colors[0];
+      const itemKey = `${prod.id}-${chosenColor}-${size}`;
+      const existing = cart.find(item => item.key === itemKey);
+
+      if (existing) {
+        existing.qty += qty;
+      } else {
+        cart.push({
+          key: itemKey,
+          id: prod.id,
+          name: prod.name,
+          enName: prod.enName,
+          price: prod.price,
+          color: chosenColor,
+          size: size,
+          image: prod.image,
+          qty: qty
+        });
+      }
+
+      saveCart();
+      updateCartUI();
+      showToast(`已加入購物袋：${prod.name} (${chosenColor} / ${size})`);
+    }
+
+    // Update Quantity or Remove Item
+    function updateItemQty(key, delta) {
+      const idx = cart.findIndex(item => item.key === key);
+      if (idx === -1) return;
+
+      cart[idx].qty += delta;
+      if (cart[idx].qty <= 0) {
+        cart.splice(idx, 1);
+      }
+      saveCart();
+      updateCartUI();
+    }
+
+    function removeItem(key) {
+      cart = cart.filter(item => item.key !== key);
+      saveCart();
+      updateCartUI();
+      showToast('已從購物袋移除單品');
+    }
+
+    // 4. RENDER FUNCTIONS
+
+    // Create Product Card HTML
+    function createProductCardHTML(prod) {
+      return `
+        <div class="group flex flex-col justify-between">
+          <div>
+            <div class="editorial-img-wrap aspect-[3/4] relative cursor-pointer" onclick="openProductModal('${prod.id}')">
+              <img 
+                src="${prod.image}" 
+                onerror="this.src='https://placehold.co/600x800/E5E5E5/111111?text=VOID+FORM'"
+                alt="${prod.name}" 
+                class="w-full h-full object-cover"
+              />
+              ${prod.isNew ? '<span class="absolute top-3 left-3 bg-obsidian text-offwhite text-[9px] tracking-[0.2em] uppercase px-2.5 py-1">NEW</span>' : ''}
+              
+              <!-- Quick View Hover Overlay -->
+              <div class="absolute inset-x-0 bottom-0 p-3 opacity-0 group-hover:opacity-100 transition-opacity duration-300 hidden sm:block">
+                <button 
+                  type="button"
+                  onclick="event.stopPropagation(); openProductModal('${prod.id}')"
+                  class="w-full bg-offwhite/95 text-obsidian border border-obsidian py-2.5 text-[11px] tracking-[0.18em] uppercase hover:bg-obsidian hover:text-offwhite transition"
+                >
+                  選擇尺寸 / 檢視細節
+                </button>
+              </div>
+            </div>
+
+            <div class="mt-3.5 cursor-pointer" onclick="openProductModal('${prod.id}')">
+              <div class="flex justify-between items-start gap-2">
+                <h3 class="text-xs sm:text-sm font-medium tracking-wide leading-snug group-hover:underline underline-offset-4">${prod.name}</h3>
+              </div>
+              <p class="font-serif italic text-xs text-muted mt-0.5">${prod.enName}</p>
+              <div class="mt-2 flex items-center justify-between">
+                <span class="text-xs sm:text-sm font-medium">${formatPrice(prod.price)}</span>
+                <span class="text-[10px] text-muted tracking-wider">${prod.colors.join(' / ')}</span>
+              </div>
+            </div>
+          </div>
+
+          <button 
+            type="button"
+            onclick="addToCart('${prod.id}')"
+            class="mt-3.5 w-full border border-bordergray hover:border-obsidian hover:bg-obsidian hover:text-offwhite py-2 text-[11px] tracking-[0.18em] uppercase transition"
+          >
+            + 加入購物車
+          </button>
+        </div>
+      `;
+    }
+
+    // Render Home New Arrivals
+    function renderHomeNewArrivals() {
+      const container = document.getElementById('home-new-arrivals');
+      if (!container) return;
+      const newItems = PRODUCTS.filter(p => p.isNew).slice(0, 4);
+      container.innerHTML = newItems.map(createProductCardHTML).join('');
+    }
+
+    // Render Shop Grid with Filters & Sorting
+    function renderShopGrid() {
+      const grid = document.getElementById('shop-product-grid');
+      const countLabel = document.getElementById('product-count-label');
+      if (!grid) return;
+
+      let filtered = PRODUCTS.filter(p => {
+        const matchCat = activeCategory === 'All' || p.category === activeCategory;
+        const matchSearch = p.name.toLowerCase().includes(searchQuery.toLowerCase()) || 
+                            p.enName.toLowerCase().includes(searchQuery.toLowerCase());
+        return matchCat && matchSearch;
+      });
+
+      if (activeSort === 'price-asc') {
+        filtered.sort((a, b) => a.price - b.price);
+      } else if (activeSort === 'price-desc') {
+        filtered.sort((a, b) => b.price - a.price);
+      }
+
+      countLabel.textContent = `顯示 ${filtered.length} 件單品`;
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full py-20 text-center border border-bordergray bg-white">
+            <p class="font-serif text-xl mb-2">找不到符合條件的單品</p>
+            <p class="text-xs text-muted mb-5">請嘗試清除搜尋關鍵字或切換其他分類。</p>
+            <button onclick="resetShopFilters()" class="border border-obsidian px-6 py-2.5 text-xs tracking-widest uppercase hover:bg-obsidian hover:text-offwhite transition">
+              重設篩選條件
+            </button>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(createProductCardHTML).join('');
+    }
+
+    function resetShopFilters() {
+      activeCategory = 'All';
+      activeSort = 'default';
+      searchQuery = '';
+      document.getElementById('shop-search-input').value = '';
+      document.getElementById('shop-sort-select').value = 'default';
+      document.querySelectorAll('.cat-btn').forEach(btn => {
+        if (btn.dataset.cat === 'All') {
+          btn.classList.add('bg-obsidian', 'text-offwhite', 'border-obsidian');
+          btn.classList.remove('bg-transparent', 'text-obsidian', 'border-bordergray');
+        } else {
+          btn.classList.remove('bg-obsidian', 'text-offwhite', 'border-obsidian');
+          btn.classList.add('bg-transparent', 'text-obsidian', 'border-bordergray');
+        }
+      });
+      renderShopGrid();
+    }
+
+    // Render Lookbook Page
+    function renderLookbooks() {
+      const container = document.getElementById('lookbook-container');
+      if (!container) return;
+
+      container.innerHTML = LOOKBOOKS.map((look, idx) => {
+        const isReversed = idx % 2 === 1;
+        const outfitProducts = look.itemIds.map(id => PRODUCTS.find(p => p.id === id)).filter(Boolean);
+        const totalOutfitPrice = outfitProducts.reduce((sum, p) => sum + p.price, 0);
+
+        return `
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center">
+            <div class="lg:col-span-6 ${isReversed ? 'lg:order-2' : ''}">
+              <div class="editorial-img-wrap aspect-[4/5]">
+                <img 
+                  src="${look.image}" 
+                  onerror="this.src='https://placehold.co/800x1000/111111/FAFAFA?text=${look.number}'"
+                  alt="${look.title}" 
+                  class="w-full h-full object-cover"
+                />
+              </div>
+            </div>
+
+            <div class="lg:col-span-6 ${isReversed ? 'lg:order-1' : ''} space-y-6">
+              <span class="text-xs tracking-[0.3em] text-muted uppercase">${look.number}</span>
+              <h2 class="font-serif text-2xl sm:text-4xl tracking-wide">${look.title}</h2>
+              <p class="text-xs sm:text-sm text-muted leading-relaxed">${look.subtitle}</p>
+
+              <div class="border-t border-bordergray pt-6 space-y-4">
+                <p class="text-[11px] tracking-[0.2em] uppercase text-muted">搭配單品 ITEMS IN THIS LOOK</p>
+                ${outfitProducts.map(item => `
+                  <div class="flex items-center justify-between border border-bordergray bg-white p-3">
+                    <div class="flex items-center gap-3.5 cursor-pointer" onclick="openProductModal('${item.id}')">
+                      <img src="${item.image}" alt="${item.name}" class="w-12 h-16 object-cover bg-stone" />
+                      <div>
+                        <h4 class="text-xs sm:text-sm font-medium hover:underline">${item.name}</h4>
+                        <p class="text-xs text-muted mt-0.5">${formatPrice(item.price)}</p>
+                      </div>
+                    </div>
+                    <button 
+                      onclick="addToCart('${item.id}')"
+                      class="border border-obsidian px-3.5 py-2 text-[11px] tracking-[0.15em] uppercase hover:bg-obsidian hover:text-offwhite transition shrink-0"
+                    >
+                      + 加入
+                    </button>
+                  </div>
+                `).join('')}
+              </div>
+
+              <div class="pt-2">
+                <button 
+                  onclick="addEntireLookToCart(${JSON.stringify(look.itemIds).replace(/"/g, '&quot;')})"
+                  class="w-full sm:w-auto bg-obsidian text-offwhite px-8 py-4 text-xs tracking-[0.2em] uppercase hover:opacity-85 transition"
+                >
+                  一鍵加入整套搭配 (${formatPrice(totalOutfitPrice)})
+                </button>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function addEntireLookToCart(itemIds) {
+      itemIds.forEach(id => {
+        const prod = PRODUCTS.find(p => p.id === id);
+        if (prod) {
+          const itemKey = `${prod.id}-${prod.colors[0]}-M`;
+          const existing = cart.find(i => i.key === itemKey);
+          if (existing) {
+            existing.qty += 1;
+          } else {
+            cart.push({
+              key: itemKey,
+              id: prod.id,
+              name: prod.name,
+              enName: prod.enName,
+              price: prod.price,
+              color: prod.colors[0],
+              size: 'M',
+              image: prod.image,
+              qty: 1
+            });
+          }
+        }
+      });
+      saveCart();
+      updateCartUI();
+      showToast('已將整套穿搭單品加入購物袋！');
+    }
+
+    // Update Cart UI (Badges, Full Cart Page Items, Free Shipping Bar, Totals)
+    function updateCartUI() {
+      const totalItems = cart.reduce((sum, item) => sum + item.qty, 0);
+      const subtotal = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+
+      // Update Header & Floating Cart Badges
+      document.getElementById('header-cart-count').textContent = totalItems;
+      document.getElementById('floating-cart-badge').textContent = totalItems;
+
+      // Free Shipping Bar Logic (Threshold: NT$3,000)
+      const FREE_SHIPPING_THRESHOLD = 3000;
+      const progressText = document.getElementById('shipping-progress-text');
+      const progressPercent = document.getElementById('shipping-progress-percent');
+      const progressBar = document.getElementById('shipping-progress-bar');
+
+      if (subtotal >= FREE_SHIPPING_THRESHOLD) {
+        progressText.innerHTML = '🎉 已達免運門檻！本筆訂單享 <strong>全台灣免運費</strong>';
+        progressPercent.textContent = '100%';
+        progressBar.style.width = '100%';
+      } else {
+        const remaining = FREE_SHIPPING_THRESHOLD - subtotal;
+        const pct = Math.min(100, Math.round((subtotal / FREE_SHIPPING_THRESHOLD) * 100));
+        progressText.innerHTML = `再消費 <strong>${formatPrice(remaining)}</strong> 即可享免運費優惠`;
+        progressPercent.textContent = `${pct}%`;
+        progressBar.style.width = `${pct}%`;
+      }
+
+      // Render Cart Page List
+      const itemsContainer = document.getElementById('cart-items-container');
+      const emptyState = document.getElementById('empty-cart-state');
+      const checkoutSidebar = document.getElementById('cart-checkout-sidebar');
+
+      if (cart.length === 0) {
+        itemsContainer.classList.add('hidden');
+        checkoutSidebar.classList.add('hidden');
+        emptyState.classList.remove('hidden');
+      } else {
+        itemsContainer.classList.remove('hidden');
+        checkoutSidebar.classList.remove('hidden');
+        emptyState.classList.add('hidden');
+
+        itemsContainer.innerHTML = cart.map(item => `
+          <div class="py-6 flex gap-4 sm:gap-6 items-start">
+            <img 
+              src="${item.image}" 
+              alt="${item.name}" 
+              class="w-20 h-28 sm:w-24 sm:h-32 object-cover bg-stone border border-bordergray shrink-0"
+            />
+            <div class="flex-grow flex flex-col justify-between min-h-[7rem] sm:min-h-[8rem]">
+              <div class="flex justify-between items-start gap-2">
+                <div>
+                  <h3 class="text-sm sm:text-base font-medium tracking-wide">${item.name}</h3>
+                  <p class="font-serif italic text-xs text-muted">${item.enName}</p>
+                  <p class="text-xs text-muted mt-1.5">規格：${item.color} / 尺寸 ${item.size}</p>
+                </div>
+                <button 
+                  type="button"
+                  onclick="removeItem('${item.key}')"
+                  class="text-xs text-muted hover:text-obsidian underline underline-offset-4"
+                >
+                  移除
+                </button>
+              </div>
+
+              <div class="flex justify-between items-center mt-4 pt-2">
+                <!-- Quantity +/- Controls -->
+                <div class="inline-flex items-center border border-bordergray bg-white">
+                  <button type="button" onclick="updateItemQty('${item.key}', -1)" class="w-8 h-8 flex items-center justify-center text-sm hover:bg-stone transition">−</button>
+                  <span class="w-9 text-center text-xs font-medium">${item.qty}</span>
+                  <button type="button" onclick="updateItemQty('${item.key}', 1)" class="w-8 h-8 flex items-center justify-center text-sm hover:bg-stone transition">+</button>
+                </div>
+
+                <span class="text-sm sm:text-base font-medium">${formatPrice(item.price * item.qty)}</span>
+              </div>
+            </div>
+          </div>
+        `).join('');
+      }
+
+      // Calculate Summary Totals
+      const discountAmount = Math.round(subtotal * promoDiscountRate);
+      const afterDiscount = subtotal - discountAmount;
+      const shippingFee = (subtotal === 0 || afterDiscount >= FREE_SHIPPING_THRESHOLD) ? 0 : 80;
+      const finalTotal = afterDiscount + shippingFee;
+
+      document.getElementById('summary-subtotal').textContent = formatPrice(subtotal);
+      
+      const discountRow = document.getElementById('discount-row');
+      if (promoDiscountRate > 0) {
+        discountRow.classList.remove('hidden');
+        document.getElementById('summary-discount').textContent = `-${formatPrice(discountAmount)}`;
+      } else {
+        discountRow.classList.add('hidden');
+      }
+
+      document.getElementById('summary-shipping').textContent = shippingFee === 0 ? '免運費 NT$0' : formatPrice(shippingFee);
+      document.getElementById('summary-total').textContent = formatPrice(finalTotal);
+    }
+
+    // 5. SPA TAB NAVIGATION SYSTEM
+    function switchTab(tabName, filterCategory = null) {
+      // Hide all tab views
+      document.querySelectorAll('.tab-view').forEach(view => {
+        view.classList.remove('active');
+      });
+
+      // Show target tab view
+      const targetView = document.getElementById(`view-${tabName}`);
+      if (targetView) {
+        targetView.classList.add('active');
+      }
+
+      // Update Desktop Nav Active State
+      document.querySelectorAll('.nav-link').forEach(link => {
+        if (link.dataset.tab === tabName) {
+          link.classList.add('active-nav');
+        } else {
+          link.classList.remove('active-nav');
+        }
+      });
+
+      // Close mobile drawer if open
+      document.getElementById('mobile-menu').classList.add('hidden');
+
+      // Apply category filter if jumping from Home curated cards
+      if (tabName === 'shop' && filterCategory) {
+        activeCategory = filterCategory;
+        document.querySelectorAll('.cat-btn').forEach(btn => {
+          if (btn.dataset.cat === filterCategory) {
+            btn.classList.add('bg-obsidian', 'text-offwhite', 'border-obsidian');
+            btn.classList.remove('bg-transparent', 'text-obsidian', 'border-bordergray');
+          } else {
+            btn.classList.remove('bg-obsidian', 'text-offwhite', 'border-obsidian');
+            btn.classList.add('bg-transparent', 'text-obsidian', 'border-bordergray');
+          }
+        });
+        renderShopGrid();
+      }
+
+      // Scroll smoothly to top
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // 6. PRODUCT QUICK-VIEW MODAL LOGIC
+    function openProductModal(productId) {
+      const prod = PRODUCTS.find(p => p.id === productId);
+      if (!prod) return;
+
+      currentModalProduct = prod;
+      modalSelectedColor = prod.colors[0];
+      modalSelectedSize = 'M';
+
+      document.getElementById('modal-prod-img').src = prod.image;
+      document.getElementById('modal-prod-cat').textContent = prod.category;
+      document.getElementById('modal-prod-title').textContent = prod.name;
+      document.getElementById('modal-prod-en').textContent = prod.enName;
+      document.getElementById('modal-prod-price').textContent = formatPrice(prod.price);
+      document.getElementById('modal-prod-desc').textContent = prod.desc;
+      document.getElementById('modal-selected-color').textContent = modalSelectedColor;
+
+      // Render Color Options
+      const colorContainer = document.getElementById('modal-color-options');
+      colorContainer.innerHTML = prod.colors.map((c, i) => `
+        <button 
+          type="button" 
+          data-color="${c}"
+          class="color-opt-btn border px-3.5 py-1.5 text-xs transition ${i === 0 ? 'border-obsidian bg-obsidian text-offwhite' : 'border-bordergray hover:border-obsidian'}"
+        >
+          ${c}
+        </button>
+      `).join('');
+
+      // Bind color buttons
+      colorContainer.querySelectorAll('.color-opt-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          modalSelectedColor = btn.dataset.color;
+          document.getElementById('modal-selected-color').textContent = modalSelectedColor;
+          colorContainer.querySelectorAll('.color-opt-btn').forEach(b => {
+            b.classList.remove('border-obsidian', 'bg-obsidian', 'text-offwhite');
+            b.classList.add('border-bordergray');
+          });
+          btn.classList.remove('border-bordergray');
+          btn.classList.add('border-obsidian', 'bg-obsidian', 'text-offwhite');
+        });
+      });
+
+      // Reset Size Buttons to M
+      document.querySelectorAll('.size-opt-btn').forEach(btn => {
+        if (btn.dataset.size === 'M') {
+          btn.classList.add('border-obsidian', 'bg-obsidian', 'text-offwhite');
+          btn.classList.remove('border-bordergray');
+        } else {
+          btn.classList.remove('border-obsidian', 'bg-obsidian', 'text-offwhite');
+          btn.classList.add('border-bordergray');
+        }
+      });
+
+      document.getElementById('product-modal').classList.remove('hidden');
+    }
+
+    // 7. EVENT LISTENERS INITIALIZATION
+    document.addEventListener('DOMContentLoaded', () => {
+      initCart();
+      renderHomeNewArrivals();
+      renderShopGrid();
+      renderLookbooks();
+
+      // Tab Trigger Clicks
+      document.querySelectorAll('.tab-trigger').forEach(el => {
+        el.addEventListener('click', (e) => {
+          e.preventDefault();
+          const tab = el.dataset.tab;
+          const filter = el.dataset.filter || null;
+          if (tab) switchTab(tab, filter);
+        });
+      });
+
+      // Mobile Hamburger Toggle
+      document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+        document.getElementById('mobile-menu').classList.toggle('hidden');
+      });
+
+      // Shop Category Filter Buttons
+      document.querySelectorAll('.cat-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeCategory = btn.dataset.cat;
+          document.querySelectorAll('.cat-btn').forEach(b => {
+            b.classList.remove('bg-obsidian', 'text-offwhite', 'border-obsidian');
+            b.classList.add('bg-transparent', 'text-obsidian', 'border-bordergray');
+          });
+          btn.classList.remove('bg-transparent', 'text-obsidian', 'border-bordergray');
+          btn.classList.add('bg-obsidian', 'text-offwhite', 'border-obsidian');
+          renderShopGrid();
+        });
+      });
+
+      // Shop Search & Sort
+      document.getElementById('shop-search-input').addEventListener('input', (e) => {
+        searchQuery = e.target.value;
+        renderShopGrid();
+      });
+      document.getElementById('shop-sort-select').addEventListener('change', (e) => {
+        activeSort = e.target.value;
+        renderShopGrid();
+      });
+
+      // FAQ Accordion
+      document.querySelectorAll('.faq-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const content = btn.nextElementSibling;
+          const icon = btn.querySelector('.faq-icon');
+          const isHidden = content.classList.contains('hidden');
+          content.classList.toggle('hidden');
+          icon.textContent = isHidden ? '−' : '+';
+        });
+      });
+
+      // Product Modal Controls
+      document.getElementById('close-product-modal').addEventListener('click', () => {
+        document.getElementById('product-modal').classList.add('hidden');
+      });
+      document.getElementById('product-modal').addEventListener('click', (e) => {
+        if (e.target.id === 'product-modal') {
+          document.getElementById('product-modal').classList.add('hidden');
+        }
+      });
+
+      document.querySelectorAll('.size-opt-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          modalSelectedSize = btn.dataset.size;
+          document.querySelectorAll('.size-opt-btn').forEach(b => {
+            b.classList.remove('border-obsidian', 'bg-obsidian', 'text-offwhite');
+            b.classList.add('border-bordergray');
+          });
+          btn.classList.remove('border-bordergray');
+          btn.classList.add('border-obsidian', 'bg-obsidian', 'text-offwhite');
+        });
+      });
+
+      document.getElementById('modal-add-to-cart-btn').addEventListener('click', () => {
+        if (currentModalProduct) {
+          addToCart(currentModalProduct.id, modalSelectedColor, modalSelectedSize, 1);
+          document.getElementById('product-modal').classList.add('hidden');
+        }
+      });
+
+      document.getElementById('modal-size-guide-link').addEventListener('click', () => {
+        document.getElementById('product-modal').classList.add('hidden');
+        switchTab('faq');
+      });
+
+      // Floating LINE Modal Controls
+      document.getElementById('floating-line-btn').addEventListener('click', () => {
+        document.getElementById('line-modal').classList.remove('hidden');
+      });
+      document.getElementById('close-line-modal').addEventListener('click', () => {
+        document.getElementById('line-modal').classList.add('hidden');
+      });
+      document.getElementById('line-modal').addEventListener('click', (e) => {
+        if (e.target.id === 'line-modal') {
+          document.getElementById('line-modal').classList.add('hidden');
+        }
+      });
+
+      // Copy LINE ID with execCommand fallback for iframe/GitHub Pages compatibility
+      document.getElementById('copy-line-id-btn').addEventListener('click', () => {
+        const lineIdText = document.getElementById('line-official-id').textContent;
+        const tempInput = document.createElement('input');
+        tempInput.value = lineIdText;
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        document.execCommand('copy');
+        document.body.removeChild(tempInput);
+        showToast('已複製官方 LINE ID：' + lineIdText);
+      });
+
+      // Promo Code Application
+      document.getElementById('apply-promo-btn').addEventListener('click', () => {
+        const code = document.getElementById('promo-code-input').value.trim().toUpperCase();
+        const feedback = document.getElementById('promo-feedback');
+        feedback.classList.remove('hidden');
+
+        if (code === 'MINIMAL10') {
+          promoDiscountRate = 0.10;
+          feedback.textContent = '✓ 已成功套用 9 折優惠代碼 (MINIMAL10)';
+          feedback.className = 'text-[11px] mt-1.5 text-obsidian font-medium';
+          updateCartUI();
+        } else {
+          promoDiscountRate = 0;
+          feedback.textContent = '✕ 無效的優惠代碼，請輸入 MINIMAL10 測試折扣';
+          feedback.className = 'text-[11px] mt-1.5 text-red-600';
+          updateCartUI();
+        }
+      });
+
+      // Checkout Form Submission
+      document.getElementById('checkout-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (cart.length === 0) return;
+
+        const name = document.getElementById('chk-name').value;
+        const phone = document.getElementById('chk-phone').value;
+        const delivery = document.getElementById('chk-delivery').value;
+        const address = document.getElementById('chk-address').value;
+        const payment = document.getElementById('chk-payment').value;
+        const totalText = document.getElementById('summary-total').textContent;
+        const orderNumber = 'VF' + Date.now().toString().slice(-8);
+
+        document.getElementById('order-receipt-details').innerHTML = `
+          <div class="flex justify-between"><span class="text-muted">訂單編號：</span><span class="font-mono font-medium">${orderNumber}</span></div>
+          <div class="flex justify-between"><span class="text-muted">收件人：</span><span>${name} (${phone})</span></div>
+          <div class="flex justify-between"><span class="text-muted">配送方式：</span><span>${delivery}</span></div>
+          <div class="flex justify-between"><span class="text-muted">收件地點：</span><span class="text-right max-w-[60%]">${address}</span></div>
+          <div class="flex justify-between"><span class="text-muted">付款方式：</span><span>${payment}</span></div>
+          <div class="flex justify-between pt-2 border-t border-bordergray font-medium"><span>實付總額：</span><span>${totalText}</span></div>
+        `;
+
+        // Clear cart after successful order
+        cart = [];
+        promoDiscountRate = 0;
+        document.getElementById('promo-code-input').value = '';
+        document.getElementById('promo-feedback').classList.add('hidden');
+        saveCart();
+        updateCartUI();
+
+        document.getElementById('order-success-modal').classList.remove('hidden');
+      });
+
+      document.getElementById('close-order-modal-btn').addEventListener('click', () => {
+        document.getElementById('order-success-modal').classList.add('hidden');
+        switchTab('home');
+      });
+
+      // Newsletter Form
+      document.getElementById('newsletter-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        e.target.reset();
+        showToast('感謝訂閱！首購優惠碼 MINIMAL10 已啟用');
+      });
+    });
+  </script>
+</body>
+</html>
